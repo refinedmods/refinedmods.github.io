@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v3.2.1.json",
   "name": "v3.2.1",
-  "indexedAt": "2026-11-28T05:48:11Z",
+  "indexedAt": "2026-11-28T19:25:43Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -18,7 +18,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 261,
-          "downloadCount": 50,
+          "downloadCount": 51,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.2.1/refinedstorage-3.2.1-sources.jar"
         },
         {
@@ -476,17 +476,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 18736
+        "downloads": 18737
       },
       {
         "source": "modrinth",
-        "downloads": 13688
+        "downloads": 13726
       },
       {
         "source": "curseforge",
-        "downloads": 814863
+        "downloads": 817250
       }
     ],
-    "totalDownloads": 847287
+    "totalDownloads": 849713
   }
 }
