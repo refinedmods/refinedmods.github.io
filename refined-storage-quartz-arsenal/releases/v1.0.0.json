@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-quartz-arsenal/releases/v1.0.0.json",
   "name": "v1.0.0",
-  "indexedAt": "2026-11-30T05:36:17Z",
+  "indexedAt": "2026-12-01T00:47:50Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -146,8 +146,8 @@
       "fileName": "refinedstorage-quartz-arsenal-neoforge-1.0.0.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "NeoForge",
-        "1.21.1"
+        "1.21.1",
+        "NeoForge"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -238,13 +238,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 8082
+        "downloads": 8090
       },
       {
         "source": "curseforge",
-        "downloads": 2346688
+        "downloads": 2346770
       }
     ],
-    "totalDownloads": 2354843
+    "totalDownloads": 2354933
   }
 }

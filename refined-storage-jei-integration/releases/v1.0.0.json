@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-jei-integration/releases/v1.0.0.json",
   "name": "v1.0.0",
-  "indexedAt": "2026-11-30T05:36:24Z",
+  "indexedAt": "2026-12-01T00:47:57Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -210,8 +210,8 @@
       "fileName": "refinedstorage-jei-integration-neoforge-1.0.0.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "NeoForge",
-        "1.21.1"
+        "1.21.1",
+        "NeoForge"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -238,13 +238,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 195031
+        "downloads": 195366
       },
       {
         "source": "curseforge",
-        "downloads": 14207927
+        "downloads": 14221234
       }
     ],
-    "totalDownloads": 14403199
+    "totalDownloads": 14416841
   }
 }
