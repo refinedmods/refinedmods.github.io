@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-curios-integration/releases/v1.0.0.json",
   "name": "v1.0.0",
-  "indexedAt": "2026-12-01T00:48:08Z",
+  "indexedAt": "2026-12-02T09:57:40Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -86,8 +86,8 @@
       "fileName": "refinedstorage-curios-integration-1.0.0.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "NeoForge",
-        "1.21.1"
+        "1.21.1",
+        "NeoForge"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -114,13 +114,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 31677
+        "downloads": 31714
       },
       {
         "source": "curseforge",
-        "downloads": 12942936
+        "downloads": 12956776
       }
     ],
-    "totalDownloads": 12974630
+    "totalDownloads": 12988507
   }
 }

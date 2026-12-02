@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-addons/releases/v0.9.0.json",
   "name": "v0.9.0",
-  "indexedAt": "2026-12-01T00:48:11Z",
+  "indexedAt": "2026-12-02T09:57:46Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "fileName": "refinedstorageaddons-0.9.0.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "1.19.2",
-        "Forge"
+        "Forge",
+        "1.19.2"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -103,13 +103,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 95659
+        "downloads": 95689
       },
       {
         "source": "curseforge",
-        "downloads": 6742131
+        "downloads": 6742794
       }
     ],
-    "totalDownloads": 6837924
+    "totalDownloads": 6838617
   }
 }

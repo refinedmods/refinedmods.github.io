@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v2.0.0-beta.2.json",
   "name": "v2.0.0-beta.2",
-  "indexedAt": "2026-12-01T00:46:31Z",
+  "indexedAt": "2026-12-02T09:55:16Z",
   "type": "BETA",
   "sources": [
     {
@@ -452,8 +452,8 @@
       "fileName": "refinedstorage-neoforge-2.0.0-beta.2.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "NeoForge",
-        "1.21.1"
+        "1.21.1",
+        "NeoForge"
       ],
       "releaseType": "BETA",
       "user": {
@@ -480,13 +480,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 40594
+        "downloads": 40596
       },
       {
         "source": "curseforge",
-        "downloads": 2623217
+        "downloads": 2623428
       }
     ],
-    "totalDownloads": 2664523
+    "totalDownloads": 2664736
   }
 }

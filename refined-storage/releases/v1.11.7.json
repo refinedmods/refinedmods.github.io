@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.11.7.json",
   "name": "v1.11.7",
-  "indexedAt": "2026-12-01T00:46:31Z",
+  "indexedAt": "2026-12-02T09:55:16Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "fileName": "refinedstorage-1.11.7.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "1.19.2",
-        "Forge"
+        "Forge",
+        "1.19.2"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -103,13 +103,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 146684
+        "downloads": 146711
       },
       {
         "source": "curseforge",
-        "downloads": 4010344
+        "downloads": 4011036
       }
     ],
-    "totalDownloads": 4157066
+    "totalDownloads": 4157785
   }
 }

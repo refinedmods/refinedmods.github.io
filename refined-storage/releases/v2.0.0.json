@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v2.0.0.json",
   "name": "v2.0.0",
-  "indexedAt": "2026-12-01T00:46:31Z",
+  "indexedAt": "2026-12-02T09:55:16Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -452,8 +452,8 @@
       "fileName": "refinedstorage-neoforge-2.0.0.jar",
       "status": "APPROVED",
       "gameVersions": [
-        "NeoForge",
-        "1.21.1"
+        "1.21.1",
+        "NeoForge"
       ],
       "releaseType": "RELEASE",
       "user": {
@@ -480,13 +480,13 @@
       },
       {
         "source": "modrinth",
-        "downloads": 192161
+        "downloads": 192195
       },
       {
         "source": "curseforge",
-        "downloads": 4387053
+        "downloads": 4387273
       }
     ],
-    "totalDownloads": 4579706
+    "totalDownloads": 4579960
   }
 }
