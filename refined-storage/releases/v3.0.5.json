@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v3.0.5.json",
   "name": "v3.0.5",
-  "indexedAt": "2026-12-02T09:55:16Z",
+  "indexedAt": "2026-12-04T12:23:03Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -128,7 +128,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 1144246,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.0.5/refinedstorage-fabric-3.0.5-sources.jar"
         },
         {
@@ -476,17 +476,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 161
+        "downloads": 162
       },
       {
         "source": "modrinth",
-        "downloads": 2094
+        "downloads": 2096
       },
       {
         "source": "curseforge",
-        "downloads": 49204
+        "downloads": 49211
       }
     ],
-    "totalDownloads": 51459
+    "totalDownloads": 51469
   }
 }

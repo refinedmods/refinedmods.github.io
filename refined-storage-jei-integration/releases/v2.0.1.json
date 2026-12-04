@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-jei-integration/releases/v2.0.1.json",
   "name": "v2.0.1",
-  "indexedAt": "2026-12-02T09:57:25Z",
+  "indexedAt": "2026-12-04T12:24:45Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -29,7 +29,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 261,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.1/refinedstorage-jei-integration-2.0.1.jar"
         },
         {
@@ -234,17 +234,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 30
+        "downloads": 31
       },
       {
         "source": "modrinth",
-        "downloads": 6518
+        "downloads": 6543
       },
       {
         "source": "curseforge",
-        "downloads": 799116
+        "downloads": 808570
       }
     ],
-    "totalDownloads": 805664
+    "totalDownloads": 815144
   }
 }
