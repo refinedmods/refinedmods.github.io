@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-quartz-arsenal/releases/v1.0.8.json",
   "name": "v1.0.8",
-  "indexedAt": "2026-12-10T02:05:05Z",
+  "indexedAt": "2026-12-11T05:06:06Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -73,7 +73,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 66681,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-quartz-arsenal/releases/download/v1.0.8/refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
         },
         {
@@ -234,17 +234,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 30
+        "downloads": 31
       },
       {
         "source": "modrinth",
-        "downloads": 30272
+        "downloads": 30452
       },
       {
         "source": "curseforge",
-        "downloads": 3920415
+        "downloads": 3940183
       }
     ],
-    "totalDownloads": 3950717
+    "totalDownloads": 3970666
   }
 }

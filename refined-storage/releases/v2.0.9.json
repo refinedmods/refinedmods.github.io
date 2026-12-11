@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v2.0.9.json",
   "name": "v2.0.9",
-  "indexedAt": "2026-12-10T02:03:47Z",
+  "indexedAt": "2026-12-11T05:04:17Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -183,7 +183,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 4360871,
-          "downloadCount": 94,
+          "downloadCount": 95,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.9/refinedstorage-neoforge-2.0.9.jar"
         },
         {
@@ -476,17 +476,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 328
+        "downloads": 329
       },
       {
         "source": "modrinth",
-        "downloads": 156965
+        "downloads": 157588
       },
       {
         "source": "curseforge",
-        "downloads": 4539132
+        "downloads": 4559587
       }
     ],
-    "totalDownloads": 4696425
+    "totalDownloads": 4717504
   }
 }
