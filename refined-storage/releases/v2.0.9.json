@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v2.0.9.json",
   "name": "v2.0.9",
-  "indexedAt": "2026-12-12T04:55:36Z",
+  "indexedAt": "2026-12-13T03:40:16Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -139,7 +139,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 5354096,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.9/refinedstorage-fabric-2.0.9.jar"
         },
         {
@@ -183,7 +183,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 4360871,
-          "downloadCount": 103,
+          "downloadCount": 186,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.9/refinedstorage-neoforge-2.0.9.jar"
         },
         {
@@ -476,17 +476,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 337
+        "downloads": 421
       },
       {
         "source": "modrinth",
-        "downloads": 158221
+        "downloads": 159057
       },
       {
         "source": "curseforge",
-        "downloads": 4579168
+        "downloads": 4602541
       }
     ],
-    "totalDownloads": 4737726
+    "totalDownloads": 4762019
   }
 }
