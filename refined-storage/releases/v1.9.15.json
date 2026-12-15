@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.9.15.json",
   "name": "v1.9.15",
-  "indexedAt": "2026-12-14T03:00:57Z",
+  "indexedAt": "2026-12-15T09:16:51Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -17,7 +17,7 @@
           "state": "uploaded",
           "contentType": "application/octet-stream",
           "size": 3130693,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.9.15/refinedstorage-1.9.15.jar"
         }
       ],
@@ -98,7 +98,7 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 2
+        "downloads": 3
       },
       {
         "source": "modrinth",
@@ -106,9 +106,9 @@
       },
       {
         "source": "curseforge",
-        "downloads": 4059352
+        "downloads": 4059417
       }
     ],
-    "totalDownloads": 4059655
+    "totalDownloads": 4059721
   }
 }
