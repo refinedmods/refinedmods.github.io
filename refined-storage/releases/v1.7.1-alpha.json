@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.7.1-alpha.json",
   "name": "v1.7.1-alpha",
-  "indexedAt": "2026-12-20T03:07:15Z",
+  "indexedAt": "2026-12-20T16:37:36Z",
   "type": "ALPHA",
   "sources": [
     {
@@ -17,7 +17,7 @@
           "state": "uploaded",
           "contentType": "application/octet-stream",
           "size": 1832618,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.7.1-alpha/refinedstorage-1.7.1.jar"
         }
       ],
@@ -98,17 +98,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 6
+        "downloads": 7
       },
       {
         "source": "modrinth",
-        "downloads": 111
+        "downloads": 112
       },
       {
         "source": "curseforge",
-        "downloads": 219060
+        "downloads": 219062
       }
     ],
-    "totalDownloads": 219177
+    "totalDownloads": 219181
   }
 }

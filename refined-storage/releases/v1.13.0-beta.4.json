@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.13.0-beta.4.json",
   "name": "v1.13.0-beta.4",
-  "indexedAt": "2026-12-20T03:07:15Z",
+  "indexedAt": "2026-12-20T16:37:36Z",
   "type": "BETA",
   "sources": [
     {
@@ -18,7 +18,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 3231295,
-          "downloadCount": 404,
+          "downloadCount": 407,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.13.0-beta.4/refinedstorage-1.13.0-beta.4.jar"
         }
       ],
@@ -99,17 +99,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 404
+        "downloads": 407
       },
       {
         "source": "modrinth",
-        "downloads": 4379
+        "downloads": 4383
       },
       {
         "source": "curseforge",
-        "downloads": 56885
+        "downloads": 56886
       }
     ],
-    "totalDownloads": 61668
+    "totalDownloads": 61676
   }
 }

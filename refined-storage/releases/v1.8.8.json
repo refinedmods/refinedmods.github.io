@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.8.8.json",
   "name": "v1.8.8",
-  "indexedAt": "2026-12-20T03:07:15Z",
+  "indexedAt": "2026-12-20T16:37:36Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -17,7 +17,7 @@
           "state": "uploaded",
           "contentType": "application/octet-stream",
           "size": 1890686,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.8.8/refinedstorage-1.8.8.jar"
         }
       ],
@@ -98,17 +98,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 5
+        "downloads": 6
       },
       {
         "source": "modrinth",
-        "downloads": 563
+        "downloads": 564
       },
       {
         "source": "curseforge",
-        "downloads": 2331944
+        "downloads": 2331957
       }
     ],
-    "totalDownloads": 2332512
+    "totalDownloads": 2332527
   }
 }

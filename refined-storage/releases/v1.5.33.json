@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.5.33.json",
   "name": "v1.5.33",
-  "indexedAt": "2026-12-20T03:07:15Z",
+  "indexedAt": "2026-12-20T16:37:36Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -17,7 +17,7 @@
           "state": "uploaded",
           "contentType": "application/octet-stream",
           "size": 1821882,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.5.33/refinedstorage-1.5.33.jar"
         }
       ],
@@ -98,17 +98,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 3
+        "downloads": 4
       },
       {
         "source": "modrinth",
-        "downloads": 132
+        "downloads": 133
       },
       {
         "source": "curseforge",
-        "downloads": 568351
+        "downloads": 568353
       }
     ],
-    "totalDownloads": 568486
+    "totalDownloads": 568490
   }
 }

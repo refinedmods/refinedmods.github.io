@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-emi-integration/releases/v1.0.0.json",
   "name": "v1.0.0",
-  "indexedAt": "2026-12-20T03:08:42Z",
+  "indexedAt": "2026-12-20T16:39:06Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -95,7 +95,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 43370,
-          "downloadCount": 27,
+          "downloadCount": 28,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-emi-integration/releases/download/v1.0.0/refinedstorage-emi-integration-neoforge-1.0.0.jar"
         }
       ],
@@ -234,17 +234,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 53
+        "downloads": 54
       },
       {
         "source": "modrinth",
-        "downloads": 57332
+        "downloads": 57403
       },
       {
         "source": "curseforge",
-        "downloads": 493363
+        "downloads": 493629
       }
     ],
-    "totalDownloads": 550748
+    "totalDownloads": 551086
   }
 }
