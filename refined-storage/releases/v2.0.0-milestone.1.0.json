@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v2.0.0-milestone.1.0.json",
   "name": "v2.0.0-milestone.1.0",
-  "indexedAt": "2026-12-22T18:36:06Z",
+  "indexedAt": "2026-12-23T04:20:41Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -17,7 +17,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 575691,
-          "downloadCount": 18,
+          "downloadCount": 20,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.0-milestone.1.0/refinedstorage2-fabric-2.0.0-milestone.1.0-dev.jar"
         },
         {
@@ -27,7 +27,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 449776,
-          "downloadCount": 12,
+          "downloadCount": 14,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.0-milestone.1.0/refinedstorage2-fabric-2.0.0-milestone.1.0-sources-dev.jar"
         },
         {
@@ -37,7 +37,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 509394,
-          "downloadCount": 12,
+          "downloadCount": 14,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.0-milestone.1.0/refinedstorage2-fabric-2.0.0-milestone.1.0-sources.jar"
         },
         {
@@ -47,7 +47,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 1419718,
-          "downloadCount": 38,
+          "downloadCount": 40,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.0-milestone.1.0/refinedstorage2-fabric-2.0.0-milestone.1.0.jar"
         }
       ],
@@ -70,9 +70,9 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 80
+        "downloads": 88
       }
     ],
-    "totalDownloads": 80
+    "totalDownloads": 88
   }
 }
