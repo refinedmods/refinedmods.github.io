@@ -1,0 +1,496 @@
+{
+  "url": "https://refinedmods.com/refined-storage/releases/v2.0.11.json",
+  "name": "v2.0.11",
+  "indexedAt": "2026-12-23T18:30:51Z",
+  "type": "RELEASE",
+  "sources": [
+    {
+      "id": 494921263,
+      "nodeId": "RE_kwDOEkvWPM4df-Yv",
+      "htmlUrl": "https://github.com/refinedmods/refinedstorage2/releases/tag/v2.0.11",
+      "assetsUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/releases/494921263/assets",
+      "assets": [
+        {
+          "id": 929250709,
+          "nodeId": "RA_kwDOEkvWPM43Yz2V",
+          "name": "refinedstorage-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250721,
+          "nodeId": "RA_kwDOEkvWPM43Yz2h",
+          "name": "refinedstorage-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-2.0.11.jar"
+        },
+        {
+          "id": 929250712,
+          "nodeId": "RA_kwDOEkvWPM43Yz2Y",
+          "name": "refinedstorage-autocrafting-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 46177,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-autocrafting-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250752,
+          "nodeId": "RA_kwDOEkvWPM43Yz3A",
+          "name": "refinedstorage-autocrafting-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 112225,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-autocrafting-api-2.0.11.jar"
+        },
+        {
+          "id": 929250716,
+          "nodeId": "RA_kwDOEkvWPM43Yz2c",
+          "name": "refinedstorage-common-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 2631195,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-common-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250736,
+          "nodeId": "RA_kwDOEkvWPM43Yz2w",
+          "name": "refinedstorage-common-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 3541685,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-common-2.0.11.jar"
+        },
+        {
+          "id": 929250743,
+          "nodeId": "RA_kwDOEkvWPM43Yz23",
+          "name": "refinedstorage-common-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 72428,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-common-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250723,
+          "nodeId": "RA_kwDOEkvWPM43Yz2j",
+          "name": "refinedstorage-common-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 110656,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-common-api-2.0.11.jar"
+        },
+        {
+          "id": 929250722,
+          "nodeId": "RA_kwDOEkvWPM43Yz2i",
+          "name": "refinedstorage-core-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5271,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-core-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250717,
+          "nodeId": "RA_kwDOEkvWPM43Yz2d",
+          "name": "refinedstorage-core-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 8665,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-core-api-2.0.11.jar"
+        },
+        {
+          "id": 929250737,
+          "nodeId": "RA_kwDOEkvWPM43Yz2x",
+          "name": "refinedstorage-fabric-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 1187718,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-fabric-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250747,
+          "nodeId": "RA_kwDOEkvWPM43Yz27",
+          "name": "refinedstorage-fabric-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5365566,
+          "downloadCount": 4,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-fabric-2.0.11.jar"
+        },
+        {
+          "id": 929250734,
+          "nodeId": "RA_kwDOEkvWPM43Yz2u",
+          "name": "refinedstorage-fabric-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5495,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-fabric-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250741,
+          "nodeId": "RA_kwDOEkvWPM43Yz21",
+          "name": "refinedstorage-fabric-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 6403,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-fabric-api-2.0.11.jar"
+        },
+        {
+          "id": 929250746,
+          "nodeId": "RA_kwDOEkvWPM43Yz26",
+          "name": "refinedstorage-neoforge-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 1209354,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-neoforge-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250750,
+          "nodeId": "RA_kwDOEkvWPM43Yz2-",
+          "name": "refinedstorage-neoforge-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 4371957,
+          "downloadCount": 5,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-neoforge-2.0.11.jar"
+        },
+        {
+          "id": 929250720,
+          "nodeId": "RA_kwDOEkvWPM43Yz2g",
+          "name": "refinedstorage-neoforge-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 3165,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-neoforge-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250715,
+          "nodeId": "RA_kwDOEkvWPM43Yz2b",
+          "name": "refinedstorage-neoforge-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 3829,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-neoforge-api-2.0.11.jar"
+        },
+        {
+          "id": 929250724,
+          "nodeId": "RA_kwDOEkvWPM43Yz2k",
+          "name": "refinedstorage-network-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 72183,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250725,
+          "nodeId": "RA_kwDOEkvWPM43Yz2l",
+          "name": "refinedstorage-network-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 142091,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-2.0.11.jar"
+        },
+        {
+          "id": 929250738,
+          "nodeId": "RA_kwDOEkvWPM43Yz2y",
+          "name": "refinedstorage-network-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 23790,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250719,
+          "nodeId": "RA_kwDOEkvWPM43Yz2f",
+          "name": "refinedstorage-network-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 33988,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-api-2.0.11.jar"
+        },
+        {
+          "id": 929250739,
+          "nodeId": "RA_kwDOEkvWPM43Yz2z",
+          "name": "refinedstorage-network-test-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 19935,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-test-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250751,
+          "nodeId": "RA_kwDOEkvWPM43Yz2_",
+          "name": "refinedstorage-network-test-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 33185,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-network-test-2.0.11.jar"
+        },
+        {
+          "id": 929250749,
+          "nodeId": "RA_kwDOEkvWPM43Yz29",
+          "name": "refinedstorage-query-parser-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 13590,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-query-parser-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250733,
+          "nodeId": "RA_kwDOEkvWPM43Yz2t",
+          "name": "refinedstorage-query-parser-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 29121,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-query-parser-2.0.11.jar"
+        },
+        {
+          "id": 929250735,
+          "nodeId": "RA_kwDOEkvWPM43Yz2v",
+          "name": "refinedstorage-resource-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 19466,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-resource-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250753,
+          "nodeId": "RA_kwDOEkvWPM43Yz3B",
+          "name": "refinedstorage-resource-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 33532,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-resource-api-2.0.11.jar"
+        },
+        {
+          "id": 929250745,
+          "nodeId": "RA_kwDOEkvWPM43Yz25",
+          "name": "refinedstorage-storage-api-2.0.11-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 29429,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-storage-api-2.0.11-sources.jar"
+        },
+        {
+          "id": 929250740,
+          "nodeId": "RA_kwDOEkvWPM43Yz20",
+          "name": "refinedstorage-storage-api-2.0.11.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 47887,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v2.0.11/refinedstorage-storage-api-2.0.11.jar"
+        }
+      ],
+      "uploadUrl": "https://uploads.github.com/repos/refinedmods/refinedstorage2/releases/494921263/assets{?name,label}",
+      "tagName": "v2.0.11",
+      "targetCommitish": "b3ca98683065898f48877cd115af3da9db809f3d",
+      "body": "\n### Fixed\n\n-   The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n-   Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n-   Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n-   Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n-   Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n-   Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n-   Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "draft": false,
+      "prerelease": false,
+      "updatedAt": "2026-12-23T16:55:32Z",
+      "publishedAt": "2026-12-23T16:55:29Z",
+      "tarballUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/tarball/v2.0.11",
+      "zipballUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/zipball/v2.0.11",
+      "source": "github",
+      "url": "https://api.github.com/repos/refinedmods/refinedstorage2/releases/494921263",
+      "createdAt": "2026-12-23T16:44:01Z"
+    },
+    {
+      "id": "zyftwd0e",
+      "projectId": "KDvYkUg3",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.11",
+      "changelog": "\n### Fixed\n\n-   The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n-   Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n-   Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n-   Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n-   Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n-   Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n-   Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "2f3b79d5d94f8fdb90ae14338fcd7e0bc2fd7622ce2f0d61e5580380e1b8f8ecd752975a86d64e095d1d04c62e1a65515157c50291379bb300c8b277aef61c0f",
+            "sha1": "85a7ddde80bbb8809372d0f2c6db60d1b9737a77"
+          },
+          "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/zyftwd0e/refinedstorage-fabric-2.0.11.jar",
+          "filename": "refinedstorage-fabric-2.0.11.jar",
+          "primary": true,
+          "size": 5365566
+        }
+      ],
+      "gameVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage/version/zyftwd0e",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage/version/zyftwd0e",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-23T16:56:46Z"
+    },
+    {
+      "id": "xk1Tyx25",
+      "projectId": "KDvYkUg3",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.11",
+      "changelog": "\n### Fixed\n\n-   The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n-   Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n-   Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n-   Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n-   Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n-   Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n-   Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "3cf06ef3ce66d865dd4ae614271ce5556c818c3699f6748f58069a80cd7127cd5829340440b8f2f487410a6452fc06cc9469833db71cf529344ff1f1c9d2b60f",
+            "sha1": "a39cfb2c01cbd370b2c771a007cd3fff30304566"
+          },
+          "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/xk1Tyx25/refinedstorage-neoforge-2.0.11.jar",
+          "filename": "refinedstorage-neoforge-2.0.11.jar",
+          "primary": true,
+          "size": 4371957
+        }
+      ],
+      "gameVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "neoforge"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage/version/xk1Tyx25",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage/version/xk1Tyx25",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-23T16:56:46Z"
+    },
+    {
+      "id": 10555264,
+      "dateModified": "2026-12-23T17:04:38Z",
+      "fileLength": 5365566,
+      "fileName": "refinedstorage-fabric-2.0.11.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "1.21.1",
+        "Server"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/download/10555264",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/files/10555264",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/243076/files/10555264",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-23T16:58:00Z"
+    },
+    {
+      "id": 10555279,
+      "dateModified": "2026-12-23T17:04:42Z",
+      "fileLength": 4371957,
+      "fileName": "refinedstorage-neoforge-2.0.11.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "1.21.1",
+        "NeoForge",
+        "Server"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/download/10555279",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/files/10555279",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/243076/files/10555279",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-23T16:58:32Z"
+    }
+  ],
+  "stats": {
+    "downloads": [
+      {
+        "source": "github",
+        "downloads": 48
+      },
+      {
+        "source": "modrinth",
+        "downloads": 59
+      },
+      {
+        "source": "curseforge",
+        "downloads": 34
+      }
+    ],
+    "totalDownloads": 141
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "url": "https://refinedmods.com/refined-storage/releases/v3.3.1.json",
+  "name": "v3.3.1",
+  "indexedAt": "2026-12-23T18:30:51Z",
+  "type": "RELEASE",
+  "sources": [
+    {
+      "id": 494896916,
+      "nodeId": "RE_kwDOEkvWPM4df4cU",
+      "htmlUrl": "https://github.com/refinedmods/refinedstorage2/releases/tag/v3.3.1",
+      "assetsUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/releases/494896916/assets",
+      "assets": [
+        {
+          "id": 929155983,
+          "nodeId": "RA_kwDOEkvWPM43YcuP",
+          "name": "refinedstorage-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156001,
+          "nodeId": "RA_kwDOEkvWPM43Ycuh",
+          "name": "refinedstorage-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-3.3.1.jar"
+        },
+        {
+          "id": 929156257,
+          "nodeId": "RA_kwDOEkvWPM43Ycyh",
+          "name": "refinedstorage-autocrafting-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 46955,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-autocrafting-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156271,
+          "nodeId": "RA_kwDOEkvWPM43Ycyv",
+          "name": "refinedstorage-autocrafting-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 113607,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-autocrafting-api-3.3.1.jar"
+        },
+        {
+          "id": 929156236,
+          "nodeId": "RA_kwDOEkvWPM43YcyM",
+          "name": "refinedstorage-common-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 2863607,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-common-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156238,
+          "nodeId": "RA_kwDOEkvWPM43YcyO",
+          "name": "refinedstorage-common-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 3971802,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-common-3.3.1.jar"
+        },
+        {
+          "id": 929156223,
+          "nodeId": "RA_kwDOEkvWPM43Ycx_",
+          "name": "refinedstorage-common-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 85532,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-common-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156237,
+          "nodeId": "RA_kwDOEkvWPM43YcyN",
+          "name": "refinedstorage-common-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 129415,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-common-api-3.3.1.jar"
+        },
+        {
+          "id": 929155991,
+          "nodeId": "RA_kwDOEkvWPM43YcuX",
+          "name": "refinedstorage-core-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 4399,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-core-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155984,
+          "nodeId": "RA_kwDOEkvWPM43YcuQ",
+          "name": "refinedstorage-core-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 7604,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-core-api-3.3.1.jar"
+        },
+        {
+          "id": 929156172,
+          "nodeId": "RA_kwDOEkvWPM43YcxM",
+          "name": "refinedstorage-fabric-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 1289063,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-fabric-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156214,
+          "nodeId": "RA_kwDOEkvWPM43Ycx2",
+          "name": "refinedstorage-fabric-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5883801,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-fabric-3.3.1.jar"
+        },
+        {
+          "id": 929155981,
+          "nodeId": "RA_kwDOEkvWPM43YcuN",
+          "name": "refinedstorage-fabric-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 4727,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-fabric-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155985,
+          "nodeId": "RA_kwDOEkvWPM43YcuR",
+          "name": "refinedstorage-fabric-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 6282,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-fabric-api-3.3.1.jar"
+        },
+        {
+          "id": 929156094,
+          "nodeId": "RA_kwDOEkvWPM43Ycv-",
+          "name": "refinedstorage-neoforge-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 1358775,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-neoforge-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156133,
+          "nodeId": "RA_kwDOEkvWPM43Ycwl",
+          "name": "refinedstorage-neoforge-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 4910848,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-neoforge-3.3.1.jar"
+        },
+        {
+          "id": 929155978,
+          "nodeId": "RA_kwDOEkvWPM43YcuK",
+          "name": "refinedstorage-neoforge-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 4377,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-neoforge-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155976,
+          "nodeId": "RA_kwDOEkvWPM43YcuI",
+          "name": "refinedstorage-neoforge-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5424,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-neoforge-api-3.3.1.jar"
+        },
+        {
+          "id": 929156092,
+          "nodeId": "RA_kwDOEkvWPM43Ycv8",
+          "name": "refinedstorage-network-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 87790,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156127,
+          "nodeId": "RA_kwDOEkvWPM43Ycwf",
+          "name": "refinedstorage-network-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 180035,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-3.3.1.jar"
+        },
+        {
+          "id": 929156080,
+          "nodeId": "RA_kwDOEkvWPM43Ycvw",
+          "name": "refinedstorage-network-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 30489,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156088,
+          "nodeId": "RA_kwDOEkvWPM43Ycv4",
+          "name": "refinedstorage-network-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 42424,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-api-3.3.1.jar"
+        },
+        {
+          "id": 929155999,
+          "nodeId": "RA_kwDOEkvWPM43Ycuf",
+          "name": "refinedstorage-network-test-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 21866,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-test-3.3.1-sources.jar"
+        },
+        {
+          "id": 929156082,
+          "nodeId": "RA_kwDOEkvWPM43Ycvy",
+          "name": "refinedstorage-network-test-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 44729,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-network-test-3.3.1.jar"
+        },
+        {
+          "id": 929155990,
+          "nodeId": "RA_kwDOEkvWPM43YcuW",
+          "name": "refinedstorage-query-parser-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 13493,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-query-parser-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155989,
+          "nodeId": "RA_kwDOEkvWPM43YcuV",
+          "name": "refinedstorage-query-parser-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 29019,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-query-parser-3.3.1.jar"
+        },
+        {
+          "id": 929155996,
+          "nodeId": "RA_kwDOEkvWPM43Ycuc",
+          "name": "refinedstorage-resource-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 19350,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-resource-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155995,
+          "nodeId": "RA_kwDOEkvWPM43Ycub",
+          "name": "refinedstorage-resource-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 33467,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-resource-api-3.3.1.jar"
+        },
+        {
+          "id": 929155988,
+          "nodeId": "RA_kwDOEkvWPM43YcuU",
+          "name": "refinedstorage-storage-api-3.3.1-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 29245,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-storage-api-3.3.1-sources.jar"
+        },
+        {
+          "id": 929155986,
+          "nodeId": "RA_kwDOEkvWPM43YcuS",
+          "name": "refinedstorage-storage-api-3.3.1.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 47703,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.3.1/refinedstorage-storage-api-3.3.1.jar"
+        }
+      ],
+      "uploadUrl": "https://uploads.github.com/repos/refinedmods/refinedstorage2/releases/494896916/assets{?name,label}",
+      "tagName": "v3.3.1",
+      "targetCommitish": "9579a785d902a54499f4689fd050f16c53ed274a",
+      "body": "\n### Fixed\n\n- The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n- Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n- Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n- Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n- Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n- Silk Touch Upgrade not being craftable.\n- Recipes for the Fortune and Silk Touch Upgrades, and for upgrading Storage Disks and Storage Blocks, not showing up in JEI on Fabric.\n- Fortune and Silk Touch Upgrade recipes showing any Enchanted Book as an ingredient, instead of the one with the right enchantment.\n- Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n- Grid taking half of a stack onto the cursor when it was opened by right-clicking it and the right mouse button was released over an item.\n- External Storage not showing some resources of a storage with multiple slots, such as a locked Functional Storage drawer, when a slot before them was empty.\n- Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "draft": false,
+      "prerelease": false,
+      "updatedAt": "2026-12-23T16:37:09Z",
+      "publishedAt": "2026-12-23T16:37:09Z",
+      "tarballUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/tarball/v3.3.1",
+      "zipballUrl": "https://api.github.com/repos/refinedmods/refinedstorage2/zipball/v3.3.1",
+      "source": "github",
+      "url": "https://api.github.com/repos/refinedmods/refinedstorage2/releases/494896916",
+      "createdAt": "2026-12-23T16:25:22Z"
+    },
+    {
+      "id": "bROIK89R",
+      "projectId": "KDvYkUg3",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "3.3.1",
+      "changelog": "\n### Fixed\n\n- The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n- Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n- Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n- Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n- Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n- Silk Touch Upgrade not being craftable.\n- Recipes for the Fortune and Silk Touch Upgrades, and for upgrading Storage Disks and Storage Blocks, not showing up in JEI on Fabric.\n- Fortune and Silk Touch Upgrade recipes showing any Enchanted Book as an ingredient, instead of the one with the right enchantment.\n- Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n- Grid taking half of a stack onto the cursor when it was opened by right-clicking it and the right mouse button was released over an item.\n- External Storage not showing some resources of a storage with multiple slots, such as a locked Functional Storage drawer, when a slot before them was empty.\n- Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "934a88dd848864af0f2056d19d3ecae82d5c53f94a889e8cdfb63029ee65f1955139a949bfc89e91dec8d2328272980a411f56aa08fc2a2e69f0f3966d9a4f1f",
+            "sha1": "1501a293e90886c9734bd362af80ac8a50a66a66"
+          },
+          "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/bROIK89R/refinedstorage-fabric-3.3.1.jar",
+          "filename": "refinedstorage-fabric-3.3.1.jar",
+          "primary": true,
+          "size": 5883801
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage/version/bROIK89R",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage/version/bROIK89R",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-23T16:37:58Z"
+    },
+    {
+      "id": "jnrvptxF",
+      "projectId": "KDvYkUg3",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "3.3.1",
+      "changelog": "\n### Fixed\n\n- The Controller now stores 4000 energy instead of 1000, so large networks need fewer Controllers. Existing configs keep their current value.\n- Grid extracting a different variant of an item, with an \"inaccurate extraction\" warning, when the clicked item couldn\u0027t be extracted from its storage, for example from an External Storage set to \"Insert only\".\n- Grid extracting a different variant of an item as well, with an \"inaccurate extraction\" warning, when clicking an item quickly several times while holding Shift.\n- Autocrafter crashing and getting removed when another mod, such as Logistics Networks, started a new autocrafting task on it as soon as a previous task finished.\n- Importer, Exporter, Constructor, Destructor and Disk Interface using less energy than shown when they had fewer than 4 Speed Upgrades.\n- Silk Touch Upgrade not being craftable.\n- Recipes for the Fortune and Silk Touch Upgrades, and for upgrading Storage Disks and Storage Blocks, not showing up in JEI on Fabric.\n- Fortune and Silk Touch Upgrade recipes showing any Enchanted Book as an ingredient, instead of the one with the right enchantment.\n- Server crashing when a network stored an extremely large amount of a single resource, for example with infinite storage disks from addons.\n- Grid taking half of a stack onto the cursor when it was opened by right-clicking it and the right mouse button was released over an item.\n- External Storage not showing some resources of a storage with multiple slots, such as a locked Functional Storage drawer, when a slot before them was empty.\n- Grid showing a resource with an amount of 0 instead of removing it, after scrolling over the Grid with the mouse wheel.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "32fa429dfb015fb2a940341df52cfe796d311857cddea01556acde807cfd218c2ae37de84ff4ee88c3afa7a19ec09f36ec6c217b6993a812e66dd90197260bab",
+            "sha1": "3afa5746604cf88f2f8695510f905f96938d3f1c"
+          },
+          "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/jnrvptxF/refinedstorage-neoforge-3.3.1.jar",
+          "filename": "refinedstorage-neoforge-3.3.1.jar",
+          "primary": true,
+          "size": 4910848
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "neoforge"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage/version/jnrvptxF",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage/version/jnrvptxF",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-23T16:38:06Z"
+    },
+    {
+      "id": 10554806,
+      "dateModified": "2026-12-23T16:41:53Z",
+      "fileLength": 5883801,
+      "fileName": "refinedstorage-fabric-3.3.1.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/download/10554806",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/files/10554806",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/243076/files/10554806",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-23T16:38:08Z"
+    },
+    {
+      "id": 10554810,
+      "dateModified": "2026-12-23T16:41:58Z",
+      "fileLength": 4910848,
+      "fileName": "refinedstorage-neoforge-3.3.1.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "NeoForge",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/download/10554810",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/files/10554810",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/243076/files/10554810",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-23T16:38:16Z"
+    }
+  ],
+  "stats": {
+    "downloads": [
+      {
+        "source": "github",
+        "downloads": 41
+      },
+      {
+        "source": "modrinth",
+        "downloads": 16
+      },
+      {
+        "source": "curseforge",
+        "downloads": 13
+      }
+    ],
+    "totalDownloads": 70
+  }
+}
