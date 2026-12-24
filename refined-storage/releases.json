@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases.json",
   "name": "Refined Storage",
-  "indexedAt": "2026-12-23T18:30:51Z",
+  "indexedAt": "2026-12-24T04:28:00Z",
   "releases": [
     {
       "name": "v0.1.0-alpha",
@@ -4029,23 +4029,36 @@
         "https://api.github.com/repos/refinedmods/refinedstorage2/releases/494896916"
       ],
       "createdAt": "2026-12-23T16:25:22Z"
+    },
+    {
+      "name": "v3.3.2",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage/releases/v3.3.2.json",
+      "sources": [
+        "https://www.curseforge.com/api/v1/mods/243076/files/10557139",
+        "https://www.curseforge.com/api/v1/mods/243076/files/10557140",
+        "https://api.modrinth.com/v2/project/refined-storage/version/11KN9jq1",
+        "https://api.modrinth.com/v2/project/refined-storage/version/bzCUWcuh",
+        "https://api.github.com/repos/refinedmods/refinedstorage2/releases/495059466"
+      ],
+      "createdAt": "2026-12-23T18:38:02Z"
     }
   ],
   "stats": {
     "downloads": [
       {
         "source": "github",
-        "downloads": 65681
+        "downloads": 66518
       },
       {
         "source": "modrinth",
-        "downloads": 3338272
+        "downloads": 3339737
       },
       {
         "source": "curseforge",
-        "downloads": 161496555
+        "downloads": 161530734
       }
     ],
-    "totalDownloads": 164900508
+    "totalDownloads": 164936989
   }
 }
