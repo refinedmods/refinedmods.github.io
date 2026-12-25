@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v1.12.4.json",
   "name": "v1.12.4",
-  "indexedAt": "2026-12-25T04:06:39Z",
+  "indexedAt": "2026-12-25T18:11:06Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -18,7 +18,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 3300191,
-          "downloadCount": 131,
+          "downloadCount": 133,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage/releases/download/v1.12.4/refinedstorage-1.12.4.jar"
         }
       ],
@@ -101,17 +101,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 131
+        "downloads": 133
       },
       {
         "source": "modrinth",
-        "downloads": 2217689
+        "downloads": 2221819
       },
       {
         "source": "curseforge",
-        "downloads": 29476234
+        "downloads": 29491903
       }
     ],
-    "totalDownloads": 31694054
+    "totalDownloads": 31713855
   }
 }
