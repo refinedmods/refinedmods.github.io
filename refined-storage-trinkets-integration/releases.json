@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-trinkets-integration/releases.json",
   "name": "Refined Storage - Trinkets Integration",
-  "indexedAt": "2026-12-25T18:12:38Z",
+  "indexedAt": "2026-12-26T04:05:57Z",
   "releases": [
     {
       "name": "v0.1.0",
@@ -49,23 +49,36 @@
         "https://api.modrinth.com/v2/project/refined-storage-trinkets-integration/version/G9QXGkZR"
       ],
       "createdAt": "2025-03-28T19:10:51Z"
+    },
+    {
+      "name": "v2.0.0",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage-trinkets-integration/releases/v2.0.0.json",
+      "sources": [
+        "https://api.github.com/repos/refinedmods/refinedstorage-trinkets-integration/releases/497735092",
+        "https://api.modrinth.com/v2/project/refined-storage-trinkets-integration/version/vW2DkvOs",
+        "https://www.curseforge.com/api/v1/mods/1230748/files/10609038",
+        "https://api.modrinth.com/v2/project/refined-storage-trinkets-integration/version/R8dyL6s2",
+        "https://www.curseforge.com/api/v1/mods/1230748/files/10609037"
+      ],
+      "createdAt": "2026-12-25T21:17:56Z"
     }
   ],
   "stats": {
     "downloads": [
       {
         "source": "github",
-        "downloads": 87
+        "downloads": 107
       },
       {
         "source": "modrinth",
-        "downloads": 13334
+        "downloads": 13348
       },
       {
         "source": "curseforge",
-        "downloads": 8842
+        "downloads": 8854
       }
     ],
-    "totalDownloads": 22263
+    "totalDownloads": 22309
   }
 }

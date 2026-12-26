@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-curios-integration/releases.json",
   "name": "Refined Storage - Curios Integration",
-  "indexedAt": "2026-12-25T18:12:36Z",
+  "indexedAt": "2026-12-26T04:05:55Z",
   "releases": [
     {
       "name": "v0.1.0",
@@ -62,23 +62,34 @@
         "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/releases/313711680"
       ],
       "createdAt": "2026-04-26T07:33:25Z"
+    },
+    {
+      "name": "v2.1.0",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage-curios-integration/releases/v2.1.0.json",
+      "sources": [
+        "https://www.curseforge.com/api/v1/mods/1230729/files/10606952",
+        "https://api.modrinth.com/v2/project/refined-storage-curios-integration/version/Z7fBLnz0",
+        "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/releases/497648761"
+      ],
+      "createdAt": "2026-12-25T19:23:24Z"
     }
   ],
   "stats": {
     "downloads": [
       {
         "source": "github",
-        "downloads": 268
+        "downloads": 282
       },
       {
         "source": "modrinth",
-        "downloads": 35217
+        "downloads": 35263
       },
       {
         "source": "curseforge",
-        "downloads": 14322434
+        "downloads": 14335333
       }
     ],
-    "totalDownloads": 14357919
+    "totalDownloads": 14370878
   }
 }

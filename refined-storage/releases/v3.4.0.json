@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases/v3.4.0.json",
   "name": "v3.4.0",
-  "indexedAt": "2026-12-25T18:11:06Z",
+  "indexedAt": "2026-12-26T04:04:35Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -183,7 +183,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 4921984,
-          "downloadCount": 2,
+          "downloadCount": 4,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage2/releases/download/v3.4.0/refinedstorage-neoforge-3.4.0.jar"
         },
         {
@@ -480,17 +480,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 27
+        "downloads": 29
       },
       {
         "source": "modrinth",
-        "downloads": 37
+        "downloads": 46
       },
       {
         "source": "curseforge",
-        "downloads": 84
+        "downloads": 132
       }
     ],
-    "totalDownloads": 148
+    "totalDownloads": 207
   }
 }

@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-curios-integration/releases/v2.0.0.json",
   "name": "v2.0.0",
-  "indexedAt": "2026-12-25T18:12:36Z",
+  "indexedAt": "2026-12-26T04:05:55Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -18,7 +18,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 7749,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-curios-integration/releases/download/v2.0.0/refinedstorage-curios-integration-2.0.0-sources.jar"
         },
         {
@@ -29,7 +29,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 11158,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-curios-integration/releases/download/v2.0.0/refinedstorage-curios-integration-2.0.0.jar"
         }
       ],
@@ -110,7 +110,7 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 5
+        "downloads": 7
       },
       {
         "source": "modrinth",
@@ -118,9 +118,9 @@
       },
       {
         "source": "curseforge",
-        "downloads": 44025
+        "downloads": 44026
       }
     ],
-    "totalDownloads": 44148
+    "totalDownloads": 44151
   }
 }

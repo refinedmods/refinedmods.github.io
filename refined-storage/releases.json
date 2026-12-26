@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage/releases.json",
   "name": "Refined Storage",
-  "indexedAt": "2026-12-25T18:11:06Z",
+  "indexedAt": "2026-12-26T04:04:35Z",
   "releases": [
     {
       "name": "v0.1.0-alpha",
@@ -3797,6 +3797,19 @@
       "createdAt": "2026-12-25T12:25:02Z"
     },
     {
+      "name": "v2.0.13",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage/releases/v2.0.13.json",
+      "sources": [
+        "https://api.modrinth.com/v2/project/refined-storage/version/sHHQkypn",
+        "https://api.github.com/repos/refinedmods/refinedstorage2/releases/497687916",
+        "https://api.modrinth.com/v2/project/refined-storage/version/zuAgTOpc",
+        "https://www.curseforge.com/api/v1/mods/243076/files/10608113",
+        "https://www.curseforge.com/api/v1/mods/243076/files/10608124"
+      ],
+      "createdAt": "2026-12-25T20:04:14Z"
+    },
+    {
       "name": "v3.0.0-beta.1",
       "type": "BETA",
       "url": "https://refinedmods.com/refined-storage/releases/v3.0.0-beta.1.json",
@@ -4068,23 +4081,36 @@
         "https://api.github.com/repos/refinedmods/refinedstorage2/releases/497277736"
       ],
       "createdAt": "2026-12-25T11:54:46Z"
+    },
+    {
+      "name": "v3.5.0",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage/releases/v3.5.0.json",
+      "sources": [
+        "https://www.curseforge.com/api/v1/mods/243076/files/10608101",
+        "https://www.curseforge.com/api/v1/mods/243076/files/10608102",
+        "https://api.github.com/repos/refinedmods/refinedstorage2/releases/497689194",
+        "https://api.modrinth.com/v2/project/refined-storage/version/bDMUp3yv",
+        "https://api.modrinth.com/v2/project/refined-storage/version/l1fy4PmE"
+      ],
+      "createdAt": "2026-12-25T20:13:59Z"
     }
   ],
   "stats": {
     "downloads": [
       {
         "source": "github",
-        "downloads": 68209
+        "downloads": 69844
       },
       {
         "source": "modrinth",
-        "downloads": 3352098
+        "downloads": 3354355
       },
       {
         "source": "curseforge",
-        "downloads": 161635417
+        "downloads": 161674475
       }
     ],
-    "totalDownloads": 165055724
+    "totalDownloads": 165098674
   }
 }

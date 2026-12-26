@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-trinkets-integration/releases/v1.0.0.json",
   "name": "v1.0.0",
-  "indexedAt": "2026-12-25T18:12:38Z",
+  "indexedAt": "2026-12-26T04:05:57Z",
   "type": "RELEASE",
   "sources": [
     {
@@ -18,7 +18,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 8816,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v1.0.0/refinedstorage-trinkets-integration-1.0.0-sources.jar"
         },
         {
@@ -29,7 +29,7 @@
           "state": "uploaded",
           "contentType": "application/java-archive",
           "size": 11723,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v1.0.0/refinedstorage-trinkets-integration-1.0.0.jar"
         }
       ],
@@ -110,17 +110,17 @@
     "downloads": [
       {
         "source": "github",
-        "downloads": 9
+        "downloads": 11
       },
       {
         "source": "modrinth",
-        "downloads": 13334
+        "downloads": 13343
       },
       {
         "source": "curseforge",
         "downloads": 8842
       }
     ],
-    "totalDownloads": 22185
+    "totalDownloads": 22196
   }
 }

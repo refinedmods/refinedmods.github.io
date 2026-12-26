@@ -1,0 +1,128 @@
+{
+  "url": "https://refinedmods.com/refined-storage-curios-integration/releases/v2.1.0.json",
+  "name": "v2.1.0",
+  "indexedAt": "2026-12-26T04:05:55Z",
+  "type": "RELEASE",
+  "sources": [
+    {
+      "id": 497648761,
+      "nodeId": "RE_kwDOMKBqa84dqYR5",
+      "htmlUrl": "https://github.com/refinedmods/refinedstorage-curios-integration/releases/tag/v2.1.0",
+      "assetsUrl": "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/releases/497648761/assets",
+      "assets": [
+        {
+          "id": 942349697,
+          "nodeId": "RA_kwDOMKBqa844Kx2B",
+          "name": "refinedstorage-curios-integration-2.1.0-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 7370,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-curios-integration/releases/download/v2.1.0/refinedstorage-curios-integration-2.1.0-sources.jar"
+        },
+        {
+          "id": 942349698,
+          "nodeId": "RA_kwDOMKBqa844Kx2C",
+          "name": "refinedstorage-curios-integration-2.1.0.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 10649,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-curios-integration/releases/download/v2.1.0/refinedstorage-curios-integration-2.1.0.jar"
+        }
+      ],
+      "uploadUrl": "https://uploads.github.com/repos/refinedmods/refinedstorage-curios-integration/releases/497648761/assets{?name,label}",
+      "tagName": "v2.1.0",
+      "targetCommitish": "bc3d4c670e6c0cd979f3b9112122e2314d595960",
+      "body": "\n### Added\n\n- Support for the Wireless Network Monitor.",
+      "draft": false,
+      "prerelease": false,
+      "updatedAt": "2026-12-25T19:24:52Z",
+      "publishedAt": "2026-12-25T19:24:52Z",
+      "tarballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/tarball/v2.1.0",
+      "zipballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/zipball/v2.1.0",
+      "source": "github",
+      "url": "https://api.github.com/repos/refinedmods/refinedstorage-curios-integration/releases/497648761",
+      "createdAt": "2026-12-25T19:23:24Z"
+    },
+    {
+      "id": 10606952,
+      "dateModified": "2026-12-25T19:29:44Z",
+      "fileLength": 10649,
+      "fileName": "refinedstorage-curios-integration-2.1.0.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "NeoForge",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-curios-integration/download/10606952",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-curios-integration/files/10606952",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/1230729/files/10606952",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T19:25:12Z"
+    },
+    {
+      "id": "Z7fBLnz0",
+      "projectId": "s6zjL86N",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.1.0",
+      "changelog": "\n### Added\n\n- Support for the Wireless Network Monitor.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "854882356bc7eb6ffdf6f61c37fcd4f4aaaf17194b1300872e4a6f2ce776c3ebed93f61e6114c8537663b123e44c5522e51bb2dae45309b6a757fb70bbfaba66",
+            "sha1": "f3d45a67aad52a79cc105631d5e31e9031c51b1a"
+          },
+          "url": "https://cdn.modrinth.com/data/s6zjL86N/versions/Z7fBLnz0/refinedstorage-curios-integration-2.1.0.jar",
+          "filename": "refinedstorage-curios-integration-2.1.0.jar",
+          "primary": true,
+          "size": 10649
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "neoforge"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage-curios-integration/version/Z7fBLnz0",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage-curios-integration/version/Z7fBLnz0",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T19:25:13Z"
+    }
+  ],
+  "stats": {
+    "downloads": [
+      {
+        "source": "github",
+        "downloads": 3
+      },
+      {
+        "source": "modrinth",
+        "downloads": 9
+      },
+      {
+        "source": "curseforge",
+        "downloads": 49
+      }
+    ],
+    "totalDownloads": 61
+  }
+}

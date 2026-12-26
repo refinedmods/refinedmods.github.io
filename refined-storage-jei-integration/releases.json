@@ -1,7 +1,7 @@
 {
   "url": "https://refinedmods.com/refined-storage-jei-integration/releases.json",
   "name": "Refined Storage - JEI Integration",
-  "indexedAt": "2026-12-25T18:12:25Z",
+  "indexedAt": "2026-12-26T04:05:46Z",
   "releases": [
     {
       "name": "v0.1.0",
@@ -140,23 +140,36 @@
         "https://api.modrinth.com/v2/project/refined-storage-jei-integration/version/zyeYfb2E"
       ],
       "createdAt": "2026-05-31T15:21:17Z"
+    },
+    {
+      "name": "v2.0.2",
+      "type": "RELEASE",
+      "url": "https://refinedmods.com/refined-storage-jei-integration/releases/v2.0.2.json",
+      "sources": [
+        "https://api.modrinth.com/v2/project/refined-storage-jei-integration/version/9s49KvYj",
+        "https://api.github.com/repos/refinedmods/refinedstorage-jei-integration/releases/497636169",
+        "https://www.curseforge.com/api/v1/mods/1230497/files/10606572",
+        "https://www.curseforge.com/api/v1/mods/1230497/files/10606571",
+        "https://api.modrinth.com/v2/project/refined-storage-jei-integration/version/3kIzQ7nt"
+      ],
+      "createdAt": "2026-12-25T19:06:12Z"
     }
   ],
   "stats": {
     "downloads": [
       {
         "source": "github",
-        "downloads": 1283
+        "downloads": 1358
       },
       {
         "source": "modrinth",
-        "downloads": 214856
+        "downloads": 215083
       },
       {
         "source": "curseforge",
-        "downloads": 15783224
+        "downloads": 15799866
       }
     ],
-    "totalDownloads": 15999363
+    "totalDownloads": 16016307
   }
 }

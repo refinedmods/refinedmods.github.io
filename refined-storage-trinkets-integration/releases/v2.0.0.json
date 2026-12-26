@@ -1,0 +1,254 @@
+{
+  "url": "https://refinedmods.com/refined-storage-trinkets-integration/releases/v2.0.0.json",
+  "name": "v2.0.0",
+  "indexedAt": "2026-12-26T04:05:57Z",
+  "type": "RELEASE",
+  "sources": [
+    {
+      "id": 497735092,
+      "nodeId": "RE_kwDOMKNAB84dqtW0",
+      "htmlUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/tag/v2.0.0",
+      "assetsUrl": "https://api.github.com/repos/refinedmods/refinedstorage-trinkets-integration/releases/497735092/assets",
+      "assets": [
+        {
+          "id": 942821182,
+          "nodeId": "RA_kwDOMKNAB844Mk8-",
+          "name": "refinedstorage-trinkets-integration-2.0.0-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-2.0.0-sources.jar"
+        },
+        {
+          "id": 942821183,
+          "nodeId": "RA_kwDOMKNAB844Mk8_",
+          "name": "refinedstorage-trinkets-integration-2.0.0.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-2.0.0.jar"
+        },
+        {
+          "id": 942821180,
+          "nodeId": "RA_kwDOMKNAB844Mk88",
+          "name": "refinedstorage-trinkets-integration-common-2.0.0-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 6786,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-common-2.0.0-sources.jar"
+        },
+        {
+          "id": 942821178,
+          "nodeId": "RA_kwDOMKNAB844Mk86",
+          "name": "refinedstorage-trinkets-integration-common-2.0.0.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 9531,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-common-2.0.0.jar"
+        },
+        {
+          "id": 942821184,
+          "nodeId": "RA_kwDOMKNAB844Mk9A",
+          "name": "refinedstorage-trinkets-integration-fabric-2.0.0-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5449,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-fabric-2.0.0-sources.jar"
+        },
+        {
+          "id": 942821181,
+          "nodeId": "RA_kwDOMKNAB844Mk89",
+          "name": "refinedstorage-trinkets-integration-fabric-2.0.0.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 12655,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-fabric-2.0.0.jar"
+        },
+        {
+          "id": 942821176,
+          "nodeId": "RA_kwDOMKNAB844Mk84",
+          "name": "refinedstorage-trinkets-integration-neoforge-2.0.0-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 5667,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-neoforge-2.0.0-sources.jar"
+        },
+        {
+          "id": 942821179,
+          "nodeId": "RA_kwDOMKNAB844Mk87",
+          "name": "refinedstorage-trinkets-integration-neoforge-2.0.0.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 12500,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-trinkets-integration/releases/download/v2.0.0/refinedstorage-trinkets-integration-neoforge-2.0.0.jar"
+        }
+      ],
+      "uploadUrl": "https://uploads.github.com/repos/refinedmods/refinedstorage-trinkets-integration/releases/497735092/assets{?name,label}",
+      "tagName": "v2.0.0",
+      "targetCommitish": "e0f11afd699f55b8a1ceaabe520127bb9578d836",
+      "body": "\n### Added\n\n- Support for the Wireless Autocrafting Monitor.\n- Support for the Wireless Network Monitor.\n- NeoForge support.\n\n### Changed\n\n- Ported to Minecraft 26.1.2.\n- Switched to [Trinkets Updated](https://modrinth.com/mod/trinkets-updated).\n- Refined Storage v3.5.0 or higher is now required.",
+      "draft": false,
+      "prerelease": false,
+      "updatedAt": "2026-12-25T21:19:35Z",
+      "publishedAt": "2026-12-25T21:19:35Z",
+      "tarballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-trinkets-integration/tarball/v2.0.0",
+      "zipballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-trinkets-integration/zipball/v2.0.0",
+      "source": "github",
+      "url": "https://api.github.com/repos/refinedmods/refinedstorage-trinkets-integration/releases/497735092",
+      "createdAt": "2026-12-25T21:17:56Z"
+    },
+    {
+      "id": "R8dyL6s2",
+      "projectId": "EkNHO3Uw",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.0",
+      "changelog": "\n### Added\n\n- Support for the Wireless Autocrafting Monitor.\n- Support for the Wireless Network Monitor.\n- NeoForge support.\n\n### Changed\n\n- Ported to Minecraft 26.1.2.\n- Switched to [Trinkets Updated](https://modrinth.com/mod/trinkets-updated).\n- Refined Storage v3.5.0 or higher is now required.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "e0c443e1a25a785bfd446a2f6008125ef59bb579b95630b1dda7f7fe153eb1ba0ffe18e22fe577b6940f84c69257810c3b6acb28fa689bc5848090affbf7714e",
+            "sha1": "dbca35a4b20bc800daec4768f63fa83877565e49"
+          },
+          "url": "https://cdn.modrinth.com/data/EkNHO3Uw/versions/R8dyL6s2/refinedstorage-trinkets-integration-fabric-2.0.0.jar",
+          "filename": "refinedstorage-trinkets-integration-fabric-2.0.0.jar",
+          "primary": true,
+          "size": 12655
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage-trinkets-integration/version/R8dyL6s2",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage-trinkets-integration/version/R8dyL6s2",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-25T21:20:11Z"
+    },
+    {
+      "id": "vW2DkvOs",
+      "projectId": "EkNHO3Uw",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.0",
+      "changelog": "\n### Added\n\n- Support for the Wireless Autocrafting Monitor.\n- Support for the Wireless Network Monitor.\n- NeoForge support.\n\n### Changed\n\n- Ported to Minecraft 26.1.2.\n- Switched to [Trinkets Updated](https://modrinth.com/mod/trinkets-updated).\n- Refined Storage v3.5.0 or higher is now required.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "b450f33877a23c05ec562ed39696d13da921fde042674ccf66574dfb90bbe4a7187f1d8e47d11107c20f7ad905474b3143bc2c838f4474f409d84438183d92d0",
+            "sha1": "446c0a18aa5c5ee5cadbe96a378fd4aaeef5fbc0"
+          },
+          "url": "https://cdn.modrinth.com/data/EkNHO3Uw/versions/vW2DkvOs/refinedstorage-trinkets-integration-neoforge-2.0.0.jar",
+          "filename": "refinedstorage-trinkets-integration-neoforge-2.0.0.jar",
+          "primary": true,
+          "size": 12500
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "neoforge"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage-trinkets-integration/version/vW2DkvOs",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage-trinkets-integration/version/vW2DkvOs",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T21:20:11Z"
+    },
+    {
+      "id": 10609037,
+      "dateModified": "2026-12-25T21:27:37Z",
+      "fileLength": 12655,
+      "fileName": "refinedstorage-trinkets-integration-fabric-2.0.0.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-trinkets-integration/download/10609037",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-trinkets-integration/files/10609037",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/1230748/files/10609037",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-25T21:20:11Z"
+    },
+    {
+      "id": 10609038,
+      "dateModified": "2026-12-25T21:27:33Z",
+      "fileLength": 12500,
+      "fileName": "refinedstorage-trinkets-integration-neoforge-2.0.0.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "NeoForge",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-trinkets-integration/download/10609038",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-trinkets-integration/files/10609038",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/1230748/files/10609038",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T21:20:12Z"
+    }
+  ],
+  "stats": {
+    "downloads": [
+      {
+        "source": "github",
+        "downloads": 13
+      },
+      {
+        "source": "modrinth",
+        "downloads": 5
+      },
+      {
+        "source": "curseforge",
+        "downloads": 12
+      }
+    ],
+    "totalDownloads": 30
+  }
+}

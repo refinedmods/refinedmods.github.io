@@ -1,0 +1,254 @@
+{
+  "url": "https://refinedmods.com/refined-storage-jei-integration/releases/v2.0.2.json",
+  "name": "v2.0.2",
+  "indexedAt": "2026-12-26T04:05:46Z",
+  "type": "RELEASE",
+  "sources": [
+    {
+      "id": 497636169,
+      "nodeId": "RE_kwDOMEAkB84dqVNJ",
+      "htmlUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/tag/v2.0.2",
+      "assetsUrl": "https://api.github.com/repos/refinedmods/refinedstorage-jei-integration/releases/497636169/assets",
+      "assets": [
+        {
+          "id": 942281882,
+          "nodeId": "RA_kwDOMEAkB844KhSa",
+          "name": "refinedstorage-jei-integration-2.0.2-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-2.0.2-sources.jar"
+        },
+        {
+          "id": 942281877,
+          "nodeId": "RA_kwDOMEAkB844KhSV",
+          "name": "refinedstorage-jei-integration-2.0.2.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 261,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-2.0.2.jar"
+        },
+        {
+          "id": 942281879,
+          "nodeId": "RA_kwDOMEAkB844KhSX",
+          "name": "refinedstorage-jei-integration-common-2.0.2-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 29506,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-common-2.0.2-sources.jar"
+        },
+        {
+          "id": 942281885,
+          "nodeId": "RA_kwDOMEAkB844KhSd",
+          "name": "refinedstorage-jei-integration-common-2.0.2.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 55340,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-common-2.0.2.jar"
+        },
+        {
+          "id": 942281871,
+          "nodeId": "RA_kwDOMEAkB844KhSP",
+          "name": "refinedstorage-jei-integration-fabric-2.0.2-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 25185,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-fabric-2.0.2-sources.jar"
+        },
+        {
+          "id": 942281872,
+          "nodeId": "RA_kwDOMEAkB844KhSQ",
+          "name": "refinedstorage-jei-integration-fabric-2.0.2.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 60381,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-fabric-2.0.2.jar"
+        },
+        {
+          "id": 942281878,
+          "nodeId": "RA_kwDOMEAkB844KhSW",
+          "name": "refinedstorage-jei-integration-neoforge-2.0.2-sources.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 25032,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-neoforge-2.0.2-sources.jar"
+        },
+        {
+          "id": 942281873,
+          "nodeId": "RA_kwDOMEAkB844KhSR",
+          "name": "refinedstorage-jei-integration-neoforge-2.0.2.jar",
+          "label": "",
+          "state": "uploaded",
+          "contentType": "application/java-archive",
+          "size": 59340,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/refinedmods/refinedstorage-jei-integration/releases/download/v2.0.2/refinedstorage-jei-integration-neoforge-2.0.2.jar"
+        }
+      ],
+      "uploadUrl": "https://uploads.github.com/repos/refinedmods/refinedstorage-jei-integration/releases/497636169/assets{?name,label}",
+      "tagName": "v2.0.2",
+      "targetCommitish": "6231ddafddc805c14b983aa977b4b6212f200e3a",
+      "body": "\n### Fixed\n\n- Support for Refined Storage v3.4.0.",
+      "draft": false,
+      "prerelease": false,
+      "updatedAt": "2026-12-25T19:08:10Z",
+      "publishedAt": "2026-12-25T19:08:10Z",
+      "tarballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-jei-integration/tarball/v2.0.2",
+      "zipballUrl": "https://api.github.com/repos/refinedmods/refinedstorage-jei-integration/zipball/v2.0.2",
+      "source": "github",
+      "url": "https://api.github.com/repos/refinedmods/refinedstorage-jei-integration/releases/497636169",
+      "createdAt": "2026-12-25T19:06:12Z"
+    },
+    {
+      "id": "9s49KvYj",
+      "projectId": "VzR5wiLo",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.2",
+      "changelog": "\n### Fixed\n\n- Support for Refined Storage v3.4.0.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "4fc6bd6fa2773a885ef2608e7a84c2f75ecdbb9a3ba7fa2a05d404661973ad955e9f20ae12c80f5e8217ac89434bebe3ab91e27168b67f5323ed72ce531d8a95",
+            "sha1": "2a1dadd08e2673ae47ffdb9b028be6538c9ce8bb"
+          },
+          "url": "https://cdn.modrinth.com/data/VzR5wiLo/versions/9s49KvYj/refinedstorage-jei-integration-fabric-2.0.2.jar",
+          "filename": "refinedstorage-jei-integration-fabric-2.0.2.jar",
+          "primary": true,
+          "size": 60381
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage-jei-integration/version/9s49KvYj",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage-jei-integration/version/9s49KvYj",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-25T19:08:44Z"
+    },
+    {
+      "id": "3kIzQ7nt",
+      "projectId": "VzR5wiLo",
+      "authorId": "R9RLzzR6",
+      "versionNumber": "2.0.2",
+      "changelog": "\n### Fixed\n\n- Support for Refined Storage v3.4.0.",
+      "versionType": "release",
+      "status": "listed",
+      "files": [
+        {
+          "hashes": {
+            "sha512": "55ca3ed6439cea2ba906be3ef17ab5be94f501b862a186cd81b03eb234631cd3cf1a5be07c2c07d74c09806659591bd5af7a8d455ed3392d9c0fb93a427eb984",
+            "sha1": "1ee4115299f63ee58eab44a70a4e805999893c94"
+          },
+          "url": "https://cdn.modrinth.com/data/VzR5wiLo/versions/3kIzQ7nt/refinedstorage-jei-integration-neoforge-2.0.2.jar",
+          "filename": "refinedstorage-jei-integration-neoforge-2.0.2.jar",
+          "primary": true,
+          "size": 59340
+        }
+      ],
+      "gameVersions": [
+        "26.1.2"
+      ],
+      "loaders": [
+        "neoforge"
+      ],
+      "htmlUrl": "https://modrinth.com/mod/refined-storage-jei-integration/version/3kIzQ7nt",
+      "source": "modrinth",
+      "url": "https://api.modrinth.com/v2/project/refined-storage-jei-integration/version/3kIzQ7nt",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T19:08:44Z"
+    },
+    {
+      "id": 10606571,
+      "dateModified": "2026-12-25T19:17:53Z",
+      "fileLength": 59340,
+      "fileName": "refinedstorage-jei-integration-neoforge-2.0.2.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "NeoForge",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration/download/10606571",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration/files/10606571",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/1230497/files/10606571",
+      "platform": "NEOFORGE",
+      "createdAt": "2026-12-25T19:08:51Z"
+    },
+    {
+      "id": 10606572,
+      "dateModified": "2026-12-25T19:17:53Z",
+      "fileLength": 60381,
+      "fileName": "refinedstorage-jei-integration-fabric-2.0.2.jar",
+      "status": "APPROVED",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "Server",
+        "26.1.2"
+      ],
+      "releaseType": "RELEASE",
+      "user": {
+        "username": "raoulvdberge",
+        "id": "24123658"
+      },
+      "additionalFilesCount": 0,
+      "hasServerPack": false,
+      "additionalServerPackFilesCount": 0,
+      "isEarlyAccessContent": false,
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration/download/10606572",
+      "htmlUrl": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration/files/10606572",
+      "source": "curseforge",
+      "url": "https://www.curseforge.com/api/v1/mods/1230497/files/10606572",
+      "platform": "FABRIC",
+      "createdAt": "2026-12-25T19:08:52Z"
+    }
+  ],
+  "stats": {
+    "downloads": [
+      {
+        "source": "github",
+        "downloads": 11
+      },
+      {
+        "source": "modrinth",
+        "downloads": 23
+      },
+      {
+        "source": "curseforge",
+        "downloads": 73
+      }
+    ],
+    "totalDownloads": 107
+  }
+}
