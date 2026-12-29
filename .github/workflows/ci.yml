@@ -7,7 +7,8 @@ on:
     - cron: "0 0,12 * * *"
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # cancel outdated runs, but never a deployment from main that is in progress
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 permissions:
   contents: read
 env:
@@ -16,8 +17,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v7
       - name: Setup Java
@@ -37,10 +36,26 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build assets
         run: npm run build
-      - name: Deploy to GitHub Pages
+      - name: Upload site
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: JamesIves/github-pages-deploy-action@v4.9.0
+        uses: actions/upload-pages-artifact@v5
         with:
-          branch: gh-pages
-          folder: dist/
-          clean: true
+          path: dist/
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
