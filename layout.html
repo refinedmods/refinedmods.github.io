@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- GitHub Pages serves 404.html at any missing URL: resolve its relative links from the site root -->
+    <base href="/" th:if="${currentComponent.root && title == 'Page not found'}">
     <script type="module" th:src="@{./assets/js/color-modes.js}"></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" th:href="@{./assets/scss/styles.scss}">
+    <link rel="stylesheet" th:href="@{./assets/scss/styles.css}">
+    <link rel="stylesheet" th:href="@{./assets/js/main.css}">
     <script type="module" th:src="@{./assets/js/main.js}"></script>
     <meta name="robots" content="noindex" th:if="${!currentComponent.latest}">
     <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">Refined Mods</title>

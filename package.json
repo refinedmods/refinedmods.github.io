@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "build": "parcel build \"output/**/**.html\" \"output/**/**.json\" \"output/**/**.xml\" \"output/robots.txt\"",
+    "build": "npm run build:site && npm run build:assets",
+    "build:site": "rm -rf dist && cp -R output dist && rm -rf dist/assets/js dist/assets/scss",
+    "build:assets": "parcel build assets/js/main.js assets/js/color-modes.js assets/scss/styles.scss --dist-dir dist/assets --public-url ./ --no-source-maps",
     "serve": "http-server dist/"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@parcel/packager-xml": "^2.14.2",
     "@parcel/transformer-sass": "^2.14.2",
     "http-server": "^14.1.1",
     "parcel": "^2.14.2"
