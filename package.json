@@ -12,15 +12,19 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@parcel/transformer-sass": "^2.14.2",
+    "@parcel/transformer-sass": "^2.16.4",
     "http-server": "^14.1.1",
-    "parcel": "^2.14.2"
+    "parcel": "^2.16.4"
   },
   "dependencies": {
-    "@docsearch/js": "^3.9.0",
+    "@docsearch/css": "^5.3.0",
+    "@docsearch/js": "^5.3.0",
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.3",
-    "bootstrap-icons": "^1.11.3",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
     "tippy.js": "^6.3.7"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }

@@ -86,8 +86,7 @@ tippy('a[data-icon-id]', {
 docsearch({
     appId: 'Q75KY3PFVW',
     apiKey: '4984e05899a5559701b041f7fd00a9dc',
-    indexName: 'refinedmods',
+    indices: ['refinedmods'],
     insights: true,
-    container: '#search-container',
-    debug: false
+    container: '#search-container'
 });
