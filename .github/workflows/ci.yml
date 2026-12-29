@@ -11,7 +11,7 @@ concurrency:
 permissions:
   contents: read
 env:
-  refinedSitesVersion: 0.6.6
+  refinedSitesVersion: 1.0.0
 jobs:
   build:
     runs-on: ubuntu-latest
