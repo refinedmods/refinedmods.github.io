@@ -1,6 +1,6 @@
 #!/bin/bash
 
-refinedSitesVersion="0.6.4"
+refinedSitesVersion="0.6.6"
 
 rm -rf gh-*
 rm -rf dist/
