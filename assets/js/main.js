@@ -129,3 +129,58 @@ if (sidebar) {
         }
     })
 }
+
+const sidebarResizer = document.querySelector('.sidebar-resizer')
+if (sidebar && sidebarResizer) {
+    const minWidth = 200
+    const keyboardStep = 20
+
+    function setSidebarWidth(width) {
+        const clamped = Math.round(Math.min(Math.max(width, minWidth), window.innerWidth / 2))
+        sidebar.style.setProperty('--sidebar-width', clamped + 'px')
+        sidebarResizer.setAttribute('aria-valuenow', String(clamped))
+        return clamped
+    }
+
+    function saveSidebarWidth() {
+        localStorage.setItem('sidebar-width', String(Math.round(sidebar.getBoundingClientRect().width)))
+    }
+
+    sidebarResizer.setAttribute('aria-valuemin', String(minWidth))
+    sidebarResizer.setAttribute('aria-valuenow', String(Math.round(sidebar.getBoundingClientRect().width)))
+
+    sidebarResizer.addEventListener('pointerdown', event => {
+        event.preventDefault()
+        sidebarResizer.setPointerCapture(event.pointerId)
+        sidebarResizer.classList.add('active')
+    })
+    sidebarResizer.addEventListener('pointermove', event => {
+        if (sidebarResizer.hasPointerCapture(event.pointerId)) {
+            setSidebarWidth(event.clientX - sidebar.getBoundingClientRect().left)
+        }
+    })
+    for (const type of ['pointerup', 'pointercancel']) {
+        sidebarResizer.addEventListener(type, event => {
+            if (!sidebarResizer.hasPointerCapture(event.pointerId)) {
+                return
+            }
+            sidebarResizer.releasePointerCapture(event.pointerId)
+            sidebarResizer.classList.remove('active')
+            saveSidebarWidth()
+        })
+    }
+    sidebarResizer.addEventListener('keydown', event => {
+        const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key]
+        if (direction) {
+            event.preventDefault()
+            setSidebarWidth(sidebar.getBoundingClientRect().width + direction * keyboardStep)
+            saveSidebarWidth()
+        }
+    })
+    // double-click resets the sidebar to its default width
+    sidebarResizer.addEventListener('dblclick', () => {
+        sidebar.style.removeProperty('--sidebar-width')
+        localStorage.removeItem('sidebar-width')
+        sidebarResizer.setAttribute('aria-valuenow', String(Math.round(sidebar.getBoundingClientRect().width)))
+    })
+}

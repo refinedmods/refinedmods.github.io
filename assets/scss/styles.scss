@@ -361,3 +361,23 @@ blockquote {
 .sidebar {
   --bs-offcanvas-width: min(400px, 85vw);
 }
+
+@media (min-width: 1200px) {
+  .sidebar {
+    width: var(--sidebar-width, 25%);
+    max-width: 50vw;
+  }
+
+  .sidebar-resizer {
+    flex: 0 0 6px;
+    width: 6px;
+    cursor: col-resize;
+    touch-action: none;
+    transition: background-color .15s;
+
+    &:hover, &:focus-visible, &.active {
+      background-color: var(--bs-primary);
+      outline: none;
+    }
+  }
+}

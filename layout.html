@@ -149,6 +149,18 @@
             </ul>
             </div>
         </div>
+        <div class="sidebar-resizer d-none d-xl-block" role="separator" aria-orientation="vertical"
+             aria-controls="sidebar" aria-label="Resize the sidebar" tabindex="0"
+             th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}"></div>
+        <script th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
+            /* apply the width the sidebar was resized to before the page is drawn, so it does not jump */
+            {
+                const width = localStorage.getItem('sidebar-width')
+                if (width) {
+                    document.getElementById('sidebar').style.setProperty('--sidebar-width', width + 'px')
+                }
+            }
+        </script>
         <div class="col scrollbar-col">
             <div class="container mt-3">
                 <h1 class="mb-2">
