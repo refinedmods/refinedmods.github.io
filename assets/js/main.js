@@ -114,3 +114,8 @@ if (cyclingRecipeSlots.length > 0) {
         })
     }, 1000)
 }
+
+const statsElement = document.getElementById('stats')
+if (statsElement) {
+    import('./stats.js').then(({initStats}) => initStats(statsElement))
+}

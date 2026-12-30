@@ -299,3 +299,65 @@ blockquote {
   font-size: .85rem;
   color: var(--bs-secondary-color);
 }
+
+.stats-root {
+  --stats-github: #257de0;
+  --stats-modrinth: #00b894;
+  --stats-curseforge: #f47230;
+  --stats-total: #257de0;
+}
+
+[data-bs-theme="dark"] .stats-root {
+  --stats-github: #338ced;
+  --stats-modrinth: #00a888;
+  --stats-curseforge: #e76624;
+  --stats-total: #338ced;
+}
+
+.stats-tile, .stats-card {
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  background-color: var(--bs-body-bg);
+}
+
+.stats-tile-label {
+  color: var(--bs-secondary-color);
+  font-size: .875rem;
+}
+
+.stats-tile-value {
+  color: var(--bs-emphasis-color);
+  font-size: 2rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-chart {
+  position: relative;
+  height: 180px;
+}
+
+.stats-chart-main {
+  height: 320px;
+}
+
+.stats-swatch {
+  display: inline-block;
+  width: .75rem;
+  height: .75rem;
+  border-radius: 2px;
+  vertical-align: baseline;
+}
+
+@each $platform in github, modrinth, curseforge {
+  [data-platform="#{$platform}"] .stats-swatch {
+    background-color: var(--stats-#{$platform});
+  }
+}
+
+.stats-root td.num, .stats-root th.num {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
