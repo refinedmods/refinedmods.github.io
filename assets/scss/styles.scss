@@ -381,3 +381,7 @@ blockquote {
     }
   }
 }
+
+.release-changelog > :last-child {
+  margin-bottom: 0;
+}

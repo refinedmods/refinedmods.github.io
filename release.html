@@ -8,11 +8,18 @@
     <main class="mb-3">
         <div th:replace="~{release-fragments.html :: details(${release}, ${release == latestRelease})}"></div>
     </main>
-    <a class="d-inline-flex align-items-center gap-1"
-       th:href="@{'./' + ${currentComponent.slug} + '/releases/index.html'}">
-        <i class="bi bi-arrow-left"></i>
-        <span th:text="${'All releases of ' + currentComponent.name}"></span>
-    </a>
+    <div class="d-flex flex-wrap justify-content-between gap-2">
+        <a class="d-inline-flex align-items-center gap-1"
+           th:href="@{'./' + ${currentComponent.slug} + '/releases/index.html'}">
+            <i class="bi bi-arrow-left"></i>
+            <span th:text="${'All releases of ' + currentComponent.name}"></span>
+        </a>
+        <a class="d-inline-flex align-items-center gap-1" th:href="${release.githubUrl}"
+           th:if="${release.githubUrl != null}">
+            <i class="bi bi-github"></i>
+            <span>Download on GitHub</span>
+        </a>
+    </div>
 </div>
 </body>
 </html>

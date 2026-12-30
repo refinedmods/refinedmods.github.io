@@ -6,29 +6,30 @@
     <span class="badge bg-warning text-dark" th:if="${release.release.type.name() == 'ALPHA'}">Alpha</span>
 </div>
 <div th:fragment="details(release, latest)" th:remove="tag">
-    <div class="text-muted d-flex flex-wrap align-items-center gap-3 mb-2">
-    <span>
-        <i class="bi bi-calendar"></i>
-        <span
-                th:text="${#dates.format(release.release.createdAt, 'yyyy-MM-dd')}"
-                th:remove="tag"></span>
-    </span>
-        <span>
-        <i class="bi bi-download"></i>
-        <span th:remove="tag"
-              th:text="${#numbers.formatInteger(release.release.stats.totalDownloads, 1, 'COMMA')}"></span>
-    </span>
-        <span th:replace="~{release-fragments.html :: badge(${release})}"></span>
-        <span class="badge bg-success" th:if="${latest}">Latest</span>
+    <div class="card mb-3">
+        <div class="card-body">
+            <div class="text-muted d-flex flex-wrap align-items-center gap-3 mb-3">
+                <span>
+                    <i class="bi bi-calendar"></i>
+                    <span th:remove="tag"
+                          th:text="${#dates.format(release.release.createdAt, 'yyyy-MM-dd')}"></span>
+                </span>
+                <span>
+                    <i class="bi bi-download"></i>
+                    <span th:remove="tag"
+                          th:text="${#numbers.formatInteger(release.release.stats.totalDownloads, 1, 'COMMA')}"></span>
+                </span>
+                <span th:replace="~{release-fragments.html :: badge(${release})}"></span>
+                <span class="badge bg-success" th:if="${latest}">Latest</span>
+            </div>
+            <div class="release-changelog" th:utext="${release.changelogHtml}"></div>
+        </div>
     </div>
 
-    <div th:utext="${release.changelogHtml}"></div>
-
-    <div class="bg-body-tertiary p-3 rounded-3 mb-0"
-         th:if="${release.githubUrl != null || !release.platforms.isEmpty()}">
+    <div class="bg-body-tertiary p-3 rounded-3 mb-0" th:if="${!release.platforms.isEmpty()}">
         <div class="d-flex flex-column flex-md-row gap-2 gap-md-3 align-items-md-center"
              th:each="platform, platformStat : ${release.platforms}"
-             th:classappend="${!platformStat.last || release.githubUrl != null} ? 'mb-3 mb-md-2'">
+             th:classappend="${!platformStat.last} ? 'mb-3 mb-md-2'">
             <strong th:if="${platform.platform.name() == 'NEOFORGE'}" class="flex-md-grow-1 text-nowrap">
                 <svg class="platform-logo" enable-background="new 0 0 24 24"
                      version="1.1" viewBox="0 0 24 24" xml:space="preserve"
@@ -84,12 +85,6 @@
                     Download on Modrinth
                 </a>
             </div>
-        </div>
-        <div class="d-flex flex-column flex-md-row justify-content-md-end" th:if="${release.githubUrl != null}">
-            <a th:href="${release.githubUrl}" class="btn btn-primary">
-                <i class="bi bi-github"></i>
-                Download on GitHub
-            </a>
         </div>
     </div>
 </div>
