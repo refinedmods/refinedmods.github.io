@@ -22,14 +22,11 @@
 
     <div th:utext="${release.changelogHtml}"></div>
 
-    <div class="bg-body-tertiary p-3 rounded-3 mb-0">
-        <a th:href="${release.githubUrl}" th:if="${release.githubUrl != null && release.platforms.isEmpty()}" class="btn btn-primary">
-            <i class="bi bi-github"></i>
-            Download on GitHub
-        </a>
+    <div class="bg-body-tertiary p-3 rounded-3 mb-0"
+         th:if="${release.githubUrl != null || !release.platforms.isEmpty()}">
         <div class="d-flex flex-wrap gap-3 align-items-center"
              th:each="platform, platformStat : ${release.platforms}"
-             th:classappend="${!platformStat.last} ? 'mb-2'">
+             th:classappend="${!platformStat.last || release.githubUrl != null} ? 'mb-2'">
             <strong th:if="${platform.platform.name() == 'NEOFORGE'}" class="flex-fill">
                 <svg class="platform-logo" enable-background="new 0 0 24 24"
                      version="1.1" viewBox="0 0 24 24" xml:space="preserve"
@@ -83,12 +80,11 @@
                 </svg>
                 Download on Modrinth
             </a>
-            <a th:href="${release.githubUrl}" th:if="${release.githubUrl != null}"
-               class="btn btn-primary">
-                <i class="bi bi-github"></i>
-                Download on GitHub
-            </a>
         </div>
+        <a th:href="${release.githubUrl}" th:if="${release.githubUrl != null}" class="btn btn-primary">
+            <i class="bi bi-github"></i>
+            Download on GitHub
+        </a>
     </div>
 </div>
 </body>
