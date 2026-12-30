@@ -65,7 +65,7 @@
              id="sidebar" tabindex="-1" aria-labelledby="sidebar-label"
              th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
             <div class="offcanvas-body flex-column p-3">
-            <div class="d-flex border-bottom pb-2 mb-2 justify-content-between">
+            <div class="d-flex flex-wrap align-items-center column-gap-2 border-bottom pb-2 mb-2 justify-content-between">
                 <a th:href="@{'./' + ${currentComponent.slug} + '/' + ${currentComponent.latest ? '' : currentComponent.version.friendlyName() + '/'} + 'index.html'}"
                    class="link-body-emphasis d-flex d-flex gap-2 align-items-center text-decoration-none">
                     <img th:src="@{./assets/images/refined-storage-logo.png}"
@@ -73,9 +73,9 @@
                          width="40"
                          height="13"
                          alt="Refined Storage logo">
-                    <span class="fs-5 fw-semibold" id="sidebar-label" th:text="${currentComponent.name}"></span>
+                    <span class="fs-5 fw-semibold text-nowrap" id="sidebar-label" th:text="${currentComponent.name}"></span>
                 </a>
-                <div class="d-flex">
+                <div class="d-flex ms-auto">
                     <button class="btn btn-outline btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
                         <span th:text="${currentComponent.version.friendlyName()}"
