@@ -22,7 +22,7 @@ let after = 0;
 for await (const path of walk(root)) {
     const source = await readFile(path);
     const { code, errors } = await minify(source, {
-        collapseWhitespaces: 'smart',
+        collapseWhitespaces: 'conservative',
         removeComments: true,
         minifyCss: true,
         minifyJs: true,
