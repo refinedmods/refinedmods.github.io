@@ -301,17 +301,27 @@ blockquote {
 }
 
 .stats-root {
-  --stats-github: #257de0;
-  --stats-modrinth: #00b894;
-  --stats-curseforge: #f47230;
   --stats-total: #257de0;
+  --stats-series-1: #257de0;
+  --stats-series-2: #f47230;
+  --stats-series-3: #00b894;
+  --stats-series-4: #f2a600;
+  --stats-series-5: #ee7fac;
+  --stats-series-6: #008a17;
+  --stats-series-7: #6a4ce2;
+  --stats-series-other: #a3a3a3;
 }
 
 [data-bs-theme="dark"] .stats-root {
-  --stats-github: #338ced;
-  --stats-modrinth: #00a888;
-  --stats-curseforge: #e76624;
   --stats-total: #338ced;
+  --stats-series-1: #338ced;
+  --stats-series-2: #e76624;
+  --stats-series-3: #00a888;
+  --stats-series-4: #d28e05;
+  --stats-series-5: #e24d8b;
+  --stats-series-6: #0aac23;
+  --stats-series-7: #9887ef;
+  --stats-series-other: #5c5c5c;
 }
 
 .stats-tile, .stats-card {
@@ -341,20 +351,6 @@ blockquote {
 
 .stats-chart-main {
   height: 320px;
-}
-
-.stats-swatch {
-  display: inline-block;
-  width: .75rem;
-  height: .75rem;
-  border-radius: 2px;
-  vertical-align: baseline;
-}
-
-@each $platform in github, modrinth, curseforge {
-  [data-platform="#{$platform}"] .stats-swatch {
-    background-color: var(--stats-#{$platform});
-  }
 }
 
 .stats-root td.num, .stats-root th.num {

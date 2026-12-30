@@ -61,39 +61,14 @@
             </div>
         </div>
 
-        <div class="row g-3 mb-4">
-            <div class="col-lg-4" data-platform="github">
-                <div class="stats-card">
-                    <h2 class="h6 mb-0 stats-platform-title" id="stats-title-github">
-                        <span class="stats-swatch"></span> GitHub
-                    </h2>
-                    <div class="stats-platform-value text-body-secondary small mb-2">–</div>
-                    <div class="stats-chart">
-                        <canvas role="img" aria-labelledby="stats-title-github"></canvas>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4" data-platform="modrinth">
-                <div class="stats-card">
-                    <h2 class="h6 mb-0 stats-platform-title" id="stats-title-modrinth">
-                        <span class="stats-swatch"></span> Modrinth
-                    </h2>
-                    <div class="stats-platform-value text-body-secondary small mb-2">–</div>
-                    <div class="stats-chart">
-                        <canvas role="img" aria-labelledby="stats-title-modrinth"></canvas>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4" data-platform="curseforge">
-                <div class="stats-card">
-                    <h2 class="h6 mb-0 stats-platform-title" id="stats-title-curseforge">
-                        <span class="stats-swatch"></span> CurseForge
-                    </h2>
-                    <div class="stats-platform-value text-body-secondary small mb-2">–</div>
-                    <div class="stats-chart">
-                        <canvas role="img" aria-labelledby="stats-title-curseforge"></canvas>
-                    </div>
-                </div>
+        <div class="stats-card mb-4" id="stats-minecraft-timeline">
+            <h2 class="h6 mb-2" id="stats-title-minecraft-timeline">Downloads per Minecraft version since the previous snapshot</h2>
+            <p class="text-body-secondary small mb-0 d-none" id="stats-minecraft-timeline-empty">
+                No new downloads in this range yet: the bars start from the second snapshot.
+            </p>
+            <div class="stats-chart stats-chart-main">
+                <canvas id="stats-chart-minecraft-timeline" role="img"
+                        aria-labelledby="stats-title-minecraft-timeline"></canvas>
             </div>
         </div>
 
@@ -131,25 +106,7 @@
             </button>
         </section>
 
-        <section id="stats-files" class="mt-4 d-none">
-            <h2 class="h4">Data files</h2>
-            <p class="text-body-secondary" id="stats-files-summary"></p>
-            <details>
-                <summary>Show files</summary>
-                <div class="table-responsive mt-2">
-                    <table class="table table-sm align-middle">
-                        <thead>
-                        <tr>
-                            <th scope="col">File</th>
-                            <th scope="col" class="num">Rows</th>
-                            <th scope="col" class="num">Size</th>
-                        </tr>
-                        </thead>
-                        <tbody id="stats-files-body"></tbody>
-                    </table>
-                </div>
-            </details>
-        </section>
+        <p id="stats-files" class="text-body-secondary small mt-4 d-none"></p>
     </main>
 </div>
 </body>

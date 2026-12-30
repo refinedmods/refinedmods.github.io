@@ -4,6 +4,7 @@ import {
     CategoryScale,
     Chart,
     Filler,
+    Legend,
     LinearScale,
     LineController,
     LineElement,
@@ -14,7 +15,7 @@ import {
 import 'chartjs-adapter-date-fns'
 import {carryForward, parseCsv as parseCsvRows} from '../../scripts/csv.mjs'
 
-Chart.register(BarController, BarElement, CategoryScale, Filler, LinearScale, LineController, LineElement, PointElement, TimeScale, Tooltip)
+Chart.register(BarController, BarElement, CategoryScale, Filler, Legend, LinearScale, LineController, LineElement, PointElement, TimeScale, Tooltip)
 
 const SOURCES = ['github', 'modrinth', 'curseforge']
 const SOURCE_NAMES = {github: 'GitHub', modrinth: 'Modrinth', curseforge: 'CurseForge'}
@@ -491,16 +492,12 @@ async function renderVersionSelect() {
     select.value = state.version
 }
 
-// the downloads of each mod loader and Minecraft version in the range (all time for the whole range),
-// or the average per day over the range
-// the downloads per value of the file in the range (all time for the whole range), or the average per day over the
-// range, of the files of the projects in view
-async function targetValues(start, end) {
+const MAX_TIMELINE_SERIES = 7
+
+// every file of the projects in view, with its rows and its mod loader and Minecraft version
+async function classifiedFiles() {
     const slugs = state.project ? [state.project] : index.projects.map(project => project.slug)
-    const daily = state.metric === 'daily'
-    const allTime = !daily && state.range === 'all'
-    const values = []
-    let firstSnapshot = Infinity
+    const files = []
     for (const slug of slugs) {
         let rows
         try {
@@ -512,8 +509,7 @@ async function targetValues(start, end) {
             continue
         }
         // files are recorded since the first snapshot of the file, which can be later than the one of the totals
-        const projectFirstSnapshot = rows[0].time
-        firstSnapshot = Math.min(firstSnapshot, projectFirstSnapshot)
+        const firstSnapshot = rows[0].time
         const byFile = new Map()
         for (const row of rows) {
             if (!byFile.has(fileKey(row))) {
@@ -529,27 +525,112 @@ async function targetValues(start, end) {
             }
             byVersion.get(version).push(fileRows)
         }
-        for (const files of byVersion.values()) {
-            const targets = classifyFiles(files.map(fileRows => fileRows[fileRows.length - 1]))
-            files.forEach((fileRows, i) => {
-                const latest = fileRows[fileRows.length - 1].downloads
-                let inRange = latest
-                if (!allTime) {
-                    // rows are only recorded on a change: a file first recorded after tracking started is new
-                    const base = fileRows[0].time > start
-                        ? (fileRows[0].time > projectFirstSnapshot ? 0 : fileRows[0].downloads)
-                        : valueAt(fileRows, start).downloads
-                    inRange = latest - base
-                }
-                values.push({...targets[i], downloads: inRange})
-            })
+        for (const versionFiles of byVersion.values()) {
+            const targets = classifyFiles(versionFiles.map(fileRows => fileRows[fileRows.length - 1]))
+            versionFiles.forEach((fileRows, i) => files.push({...targets[i], rows: fileRows, firstSnapshot}))
         }
     }
+    return files
+}
+
+// the downloads per mod loader and Minecraft version of each file in the range (all time for the whole range), or
+// the average per day over the range
+async function targetValues(start, end) {
+    const daily = state.metric === 'daily'
+    const allTime = !daily && state.range === 'all'
+    const files = await classifiedFiles()
+    const values = files.map(({loader, minecraft, rows, firstSnapshot}) => {
+        const latest = rows[rows.length - 1].downloads
+        let inRange = latest
+        if (!allTime) {
+            // rows are only recorded on a change: a file first recorded after tracking started is new
+            const base = rows[0].time > start
+                ? (rows[0].time > firstSnapshot ? 0 : rows[0].downloads)
+                : valueAt(rows, start).downloads
+            inRange = latest - base
+        }
+        return {loader, minecraft, downloads: inRange}
+    })
+    const firstSnapshot = Math.min(...files.map(file => file.firstSnapshot))
     const days = Math.max((end - Math.max(start, firstSnapshot)) / DAY, 0)
     if (daily) {
         values.forEach(value => value.downloads = days < 1 ? 0 : value.downloads / days)
     }
     return values
+}
+
+// the downloads per Minecraft version since the previous snapshot, at every snapshot in the range
+async function renderMinecraftTimeline(start, end) {
+    const card = root.querySelector('#stats-minecraft-timeline')
+    if (!card) {
+        return
+    }
+    card.classList.toggle('d-none', !!state.version)
+    if (state.version) {
+        return
+    }
+    const byTime = new Map()
+    const inRange = new Map()
+    for (const {minecraft, rows, firstSnapshot} of await classifiedFiles()) {
+        rows.forEach((row, i) => {
+            if (row.time <= start || row.time > end) {
+                return
+            }
+            // a file first recorded after tracking started is new: all its downloads are growth
+            const previous = i > 0 ? rows[i - 1].downloads : (row.time > firstSnapshot ? 0 : null)
+            // a file that is gone drops to zero: that is no download
+            const growth = previous === null ? 0 : row.downloads - previous
+            if (growth <= 0) {
+                return
+            }
+            if (!byTime.has(row.time)) {
+                byTime.set(row.time, new Map())
+            }
+            const atTime = byTime.get(row.time)
+            atTime.set(minecraft, (atTime.get(minecraft) ?? 0) + growth)
+            inRange.set(minecraft, (inRange.get(minecraft) ?? 0) + growth)
+        })
+    }
+    root.querySelector('#stats-minecraft-timeline-empty').classList.toggle('d-none', byTime.size > 0)
+    // the most downloaded versions in the range, newest first, so the colors keep the order of the versions
+    const shown = [...inRange].sort((a, b) => b[1] - a[1]).slice(0, MAX_TIMELINE_SERIES).map(([version]) => version)
+        .sort((a, b) => a === UNKNOWN ? 1 : b === UNKNOWN ? -1 : compareMinecraftVersions(b, a))
+    const other = 'Other versions'
+    const series = inRange.size > shown.length ? [...shown, other] : shown
+    const times = [...byTime.keys()].sort((a, b) => a - b)
+    const datasets = series.map((version, i) => ({
+        label: version,
+        data: times.map(time => {
+            const atTime = byTime.get(time)
+            const y = version === other
+                ? [...atTime].filter(([key]) => !shown.includes(key)).reduce((sum, [, value]) => sum + value, 0)
+                : atTime.get(version) ?? 0
+            return {x: time, y}
+        }),
+        backgroundColor: cssVar(version === other ? '--stats-series-other' : `--stats-series-${i + 1}`),
+        borderColor: cssVar('--bs-body-bg'),
+        borderWidth: {top: 1},
+        borderSkipped: 'bottom',
+        maxBarThickness: 24
+    }))
+    const options = chartOptions(Math.max(start, times[0] ?? start) - DAY / 4, end + DAY / 4, false)
+    options.scales.x.stacked = true
+    options.scales.y.stacked = true
+    options.scales.y.beginAtZero = true
+    options.scales.x.time.tooltipFormat = 'yyyy-MM-dd HH:mm'
+    options.plugins.legend = {
+        display: true,
+        position: 'top',
+        align: 'start',
+        labels: {color: cssVar('--bs-body-color'), boxWidth: 12, boxHeight: 12, useBorderRadius: true, borderRadius: 2}
+    }
+    options.plugins.tooltip.itemSort = (a, b) => b.parsed.y - a.parsed.y
+    options.plugins.tooltip.filter = item => item.parsed.y > 0
+    options.plugins.tooltip.callbacks.footer = items =>
+        `Total: ${numberFormat.format(items.reduce((sum, item) => sum + item.parsed.y, 0))}`
+    const canvas = root.querySelector('#stats-chart-minecraft-timeline')
+    charts.get(canvas)?.destroy()
+    charts.set(canvas, new Chart(canvas, {type: 'bar', data: {datasets}, options, plugins: [crosshair]}))
 }
 
 // the downloads of each mod loader and Minecraft version
@@ -682,19 +763,7 @@ async function render() {
     const chartEnd = state.metric === 'daily' ? Math.floor(end / DAY) * DAY + DAY : end
     drawChart(root.querySelector('#stats-chart-total'), 'Downloads', cssVar('--stats-total'),
         series(totals, 'total', start), chartStart, chartEnd, false, stepped)
-    for (const source of SOURCES) {
-        const card = root.querySelector(`[data-platform="${source}"]`)
-        const latest = totals[totals.length - 1][source]
-        card.classList.toggle('d-none', latest === null)
-        if (latest === null) {
-            continue
-        }
-        card.querySelector('.stats-platform-value').textContent =
-            `${formatNumber(latest)} total · ${totals.length < 2 ? '–' : formatNumber(growth(totals, source, start))} ${rangeLabel()}`
-        drawChart(card.querySelector('canvas'), SOURCE_NAMES[source], cssVar(`--stats-${source}`),
-            series(totals, source, start), chartStart, chartEnd, true, stepped)
-    }
-
+    await renderMinecraftTimeline(start, end)
     await renderTargets(start, end)
 
     if (state.version) {
@@ -726,26 +795,9 @@ function renderFiles() {
         return
     }
     const totalBytes = files.reduce((sum, file) => sum + file.bytes, 0)
-    const totalRows = files.reduce((sum, file) => sum + file.rows, 0)
-    root.querySelector('#stats-files-summary').textContent =
-        `${files.length} CSV files, ${formatBytes(totalBytes)} and ${formatNumber(totalRows)} rows in total, last updated ${index.updatedAt.replace('T', ' ').replace('Z', ' UTC')}.`
-    root.querySelector('#stats-files-body').replaceChildren(...files.map(file => {
-        const tr = document.createElement('tr')
-        const name = document.createElement('td')
-        const link = document.createElement('a')
-        link.href = root.dataset.src + file.path
-        link.textContent = file.path
-        name.append(link)
-        const rows = document.createElement('td')
-        rows.className = 'num'
-        rows.textContent = formatNumber(file.rows)
-        const size = document.createElement('td')
-        size.className = 'num'
-        size.textContent = formatBytes(file.bytes)
-        tr.append(name, rows, size)
-        return tr
-    }))
-    root.querySelector('#stats-files').classList.remove('d-none')
+    const element = root.querySelector('#stats-files')
+    element.textContent = `Data files: ${formatBytes(totalBytes)} in total, last updated ${index.updatedAt.replace('T', ' ').replace('Z', ' UTC')}.`
+    element.classList.remove('d-none')
 }
 
 // #<project slug> or #<project slug>/<version>
