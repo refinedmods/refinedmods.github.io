@@ -12,7 +12,7 @@
                 <tr>
                     <th scope="col">Version</th>
                     <th scope="col">Released on</th>
-                    <th scope="col">Downloads</th>
+                    <th scope="col" class="text-end">Downloads</th>
                 </tr>
                 </thead>
                 <tbody>
@@ -24,7 +24,7 @@
                         <span class="badge bg-success" th:if="${release == latestRelease}">Latest</span>
                     </td>
                     <td th:text="${#dates.format(release.release.createdAt, 'yyyy-MM-dd')}"></td>
-                    <td th:text="${release.release.stats.totalDownloads}"></td>
+                    <td class="text-end" th:text="${#numbers.formatInteger(release.release.stats.totalDownloads, 1, 'COMMA')}"></td>
                 </tr>
                 </tbody>
             </table>

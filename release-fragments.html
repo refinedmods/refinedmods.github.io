@@ -16,7 +16,7 @@
         <span>
         <i class="bi bi-download"></i>
         <span th:remove="tag"
-              th:text="${release.release.stats.totalDownloads}"></span>
+              th:text="${#numbers.formatInteger(release.release.stats.totalDownloads, 1, 'COMMA')}"></span>
     </span>
         <span th:replace="~{release-fragments.html :: badge(${release})}"></span>
         <span class="badge bg-success" th:if="${latest}">Latest</span>
