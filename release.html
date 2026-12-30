@@ -6,12 +6,7 @@
 <body>
 <div layout:fragment="content">
     <main class="mb-3">
-        <div class="d-flex gap-2 mb-2"
-             th:if="${release == latestRelease || release.release.type.name() != 'RELEASE'}">
-            <span th:replace="~{release-fragments.html :: badge(${release})}"></span>
-            <span class="badge bg-success" th:if="${release == latestRelease}">Latest</span>
-        </div>
-        <div th:replace="~{release-fragments.html :: details(${release})}"></div>
+        <div th:replace="~{release-fragments.html :: details(${release}, ${release == latestRelease})}"></div>
     </main>
     <a class="d-inline-flex align-items-center gap-1"
        th:href="@{'./' + ${currentComponent.slug} + '/releases/index.html'}">

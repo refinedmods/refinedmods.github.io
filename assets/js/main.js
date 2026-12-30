@@ -119,3 +119,13 @@ const statsElement = document.getElementById('stats')
 if (statsElement) {
     import('./stats.js').then(({initStats}) => initStats(statsElement))
 }
+
+const sidebar = document.getElementById('sidebar')
+if (sidebar) {
+    sidebar.addEventListener('shown.bs.offcanvas', () => {
+        const active = sidebar.querySelector('a.active')
+        if (active) {
+            active.scrollIntoView({block: 'center'})
+        }
+    })
+}

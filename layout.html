@@ -19,6 +19,11 @@
 <div class="d-flex flex-column vh-100">
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
+            <button class="btn d-xl-none me-2 px-2 border-0" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#sidebar" aria-controls="sidebar" aria-label="Open documentation menu"
+                    th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
+                <i class="bi bi-layout-sidebar fs-4"></i>
+            </button>
             <a class="navbar-brand" th:href="@{./index.html}">
                 <img th:src="@{./assets/images/logo.png}" width="109" height="40" alt="Refined Mods logo">
                 Refined Mods
@@ -56,7 +61,10 @@
         </div>
     </nav>
     <div class="row g-0 h-100 overflow-auto">
-        <div class="col-xl-3 shadow bg-light-subtle p-3 scrollbar-col" th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
+        <div class="col-xl-3 offcanvas-xl offcanvas-start flex-column shadow bg-light-subtle scrollbar-col sidebar"
+             id="sidebar" tabindex="-1" aria-labelledby="sidebar-label"
+             th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
+            <div class="offcanvas-body flex-column p-3">
             <div class="d-flex border-bottom pb-2 mb-2 justify-content-between">
                 <a th:href="@{'./' + ${currentComponent.slug} + '/' + ${currentComponent.latest ? '' : currentComponent.version.friendlyName() + '/'} + 'index.html'}"
                    class="link-body-emphasis d-flex d-flex gap-2 align-items-center text-decoration-none">
@@ -65,7 +73,7 @@
                          width="40"
                          height="13"
                          alt="Refined Storage logo">
-                    <span class="fs-5 fw-semibold" th:text="${currentComponent.name}"></span>
+                    <span class="fs-5 fw-semibold" id="sidebar-label" th:text="${currentComponent.name}"></span>
                 </a>
                 <div class="d-flex">
                     <button class="btn btn-outline btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown"
@@ -88,6 +96,10 @@
                     </ul>
                     <button class="btn btn-outline btn-sm" id="nav-expand-button" role="button" aria-label="Expand all">
                         <i class="bi bi-arrows-expand"></i>
+                    </button>
+                    <button class="btn btn-outline btn-sm d-xl-none" type="button" data-bs-dismiss="offcanvas"
+                            data-bs-target="#sidebar" aria-label="Close menu">
+                        <i class="bi bi-x-lg"></i>
                     </button>
                 </div>
             </div>
@@ -135,6 +147,7 @@
                     </div>
                 </li>
             </ul>
+            </div>
         </div>
         <div class="col scrollbar-col">
             <div class="container mt-3">
