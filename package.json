@@ -6,6 +6,9 @@
   "engines": {
     "node": ">=26"
   },
+  "browserslist": [
+    "defaults"
+  ],
   "scripts": {
     "build": "npm run build:site && npm run build:assets && npm run build:html",
     "build:site": "rm -rf dist && cp -R output dist && rm -rf dist/assets/js dist/assets/scss",
