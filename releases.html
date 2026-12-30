@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html layout:decorate="~{layout.html}">
+<head>
+    <title th:utext="${title}"></title>
+</head>
+<body>
+<div layout:fragment="content">
+    <main>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                <tr>
+                    <th scope="col">Version</th>
+                    <th scope="col">Released on</th>
+                    <th scope="col">Downloads</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="release : ${releases}">
+                    <td>
+                        <a th:href="@{'./' + ${currentComponent.slug} + '/releases/' + ${release.release.name} + '.html'}"
+                           th:text="${release.release.name}"></a>
+                        <span th:replace="~{release-fragments.html :: badge(${release})}"></span>
+                        <span class="badge bg-success" th:if="${release == latestRelease}">Latest</span>
+                    </td>
+                    <td th:text="${#dates.format(release.release.createdAt, 'yyyy-MM-dd')}"></td>
+                    <td th:text="${release.release.stats.totalDownloads}"></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+</body>
+</html>

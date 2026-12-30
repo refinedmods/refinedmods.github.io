@@ -56,7 +56,7 @@
         </div>
     </nav>
     <div class="row g-0 h-100 overflow-auto">
-        <div class="col-xl-3 shadow bg-light-subtle p-3 scrollbar-col" th:if="${!currentComponent.root}">
+        <div class="col-xl-3 shadow bg-light-subtle p-3 scrollbar-col" th:if="${!currentComponent.root && !#lists.isEmpty(navigationItems)}">
             <div class="d-flex border-bottom pb-2 mb-2 justify-content-between">
                 <a th:href="@{'./' + ${currentComponent.slug} + '/' + ${currentComponent.latest ? '' : currentComponent.version.friendlyName() + '/'} + 'index.html'}"
                    class="link-body-emphasis d-flex d-flex gap-2 align-items-center text-decoration-none">
