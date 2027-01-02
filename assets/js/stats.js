@@ -559,7 +559,14 @@ async function targetValues(start, end) {
     return values
 }
 
-// the downloads per Minecraft version since the previous snapshot, at every snapshot in the range
+const WEEK = 7 * DAY
+// the Unix epoch was a Thursday: weeks start on the Monday before it
+const FIRST_MONDAY = -3 * DAY
+// ranges longer than this show a bar per week instead of per day, so the bars stay readable
+const MAX_DAILY_BARS = 120
+
+// the downloads per Minecraft version per day (or week for long ranges): the growth between snapshots, added up for
+// the UTC day (or week) of the later snapshot, so every bar covers the same time however many snapshots it has
 async function renderMinecraftTimeline(start, end) {
     const card = root.querySelector('#stats-minecraft-timeline')
     if (!card) {
@@ -569,6 +576,10 @@ async function renderMinecraftTimeline(start, end) {
     if (state.version) {
         return
     }
+    const bucketSize = end - start > MAX_DAILY_BARS * DAY ? WEEK : DAY
+    const bucketOf = time => bucketSize === WEEK
+        ? Math.floor((time - FIRST_MONDAY) / WEEK) * WEEK + FIRST_MONDAY
+        : Math.floor(time / DAY) * DAY
     const byTime = new Map()
     const inRange = new Map()
     for (const {minecraft, rows, firstSnapshot} of await classifiedFiles()) {
@@ -583,10 +594,11 @@ async function renderMinecraftTimeline(start, end) {
             if (growth <= 0) {
                 return
             }
-            if (!byTime.has(row.time)) {
-                byTime.set(row.time, new Map())
+            const bucket = bucketOf(row.time)
+            if (!byTime.has(bucket)) {
+                byTime.set(bucket, new Map())
             }
-            const atTime = byTime.get(row.time)
+            const atTime = byTime.get(bucket)
             atTime.set(minecraft, (atTime.get(minecraft) ?? 0) + growth)
             inRange.set(minecraft, (inRange.get(minecraft) ?? 0) + growth)
         })
@@ -611,13 +623,18 @@ async function renderMinecraftTimeline(start, end) {
         borderColor: cssVar('--bs-body-bg'),
         borderWidth: {top: 1},
         borderSkipped: 'bottom',
-        maxBarThickness: 24
+        barPercentage: .9,
+        categoryPercentage: 1
     }))
-    const options = chartOptions(Math.max(start, times[0] ?? start) - DAY / 4, end + DAY / 4, false)
+    // a bar is drawn at the start of its day or week: leave half a bucket of room on both sides
+    const first = times[0] ?? bucketOf(start)
+    const last = times[times.length - 1] ?? bucketOf(end)
+    const options = chartOptions(first - bucketSize / 2, last + bucketSize / 2, false)
     options.scales.x.stacked = true
+    options.scales.x.offset = false
     options.scales.y.stacked = true
     options.scales.y.beginAtZero = true
-    options.scales.x.time.tooltipFormat = 'yyyy-MM-dd HH:mm'
+    options.scales.x.time.tooltipFormat = bucketSize === WEEK ? "'Week of' yyyy-MM-dd" : 'yyyy-MM-dd'
     options.plugins.legend = {
         display: true,
         position: 'top',
