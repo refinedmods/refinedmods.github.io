@@ -363,12 +363,22 @@ function newestMinecraftVersion(gameVersions) {
 }
 
 function loaderLabel(names) {
-    const loaders = [...new Set(names.map(name => LOADERS[name.toLowerCase()]).filter(Boolean))].sort()
-    return loaders.length > 0 ? loaders.join(' / ') : UNKNOWN
+    const loaders = new Set(names.map(name => LOADERS[name.toLowerCase()]).filter(Boolean))
+    // on Minecraft 1.20.1 NeoForge could load Forge mods, so those files are tagged with both: they are Forge files
+    if (loaders.has('Forge')) {
+        loaders.delete('NeoForge')
+    }
+    return loaders.size > 0 ? [...loaders].sort().join(' / ') : UNKNOWN
 }
 
-// the mod loader and Minecraft version of each file of a release, in the same order
+const DEVELOPER_JAR = /-(sources|javadoc|api|common|platform)/i
+const LOADER_IN_NAME = /-(neoforge|forge|fabric|quilt)-/i
+
+// the mod loader and Minecraft version of each file of a release, in the same order: null for the developer jars
+// on GitHub (sources, API, libraries and the like), which are not what players download
 function classifyFiles(files) {
+    // when some jars of a release name their loader, the ones that do not are the common code and libraries
+    const loaderJars = files.some(file => file.source === 'github' && LOADER_IN_NAME.test(file.name))
     const targets = files.map(file => file.source === 'github' ? null : {
         // CurseForge lists the mod loaders among the game versions
         loader: loaderLabel(splitList(file.source === 'modrinth' ? file.loaders : file.gameVersions)),
@@ -380,13 +390,19 @@ function classifyFiles(files) {
         if (file.source !== 'github') {
             return
         }
-        const match = file.name.match(/-(neoforge|forge|fabric|quilt)-/i)
-        let loader = 'Other'
+        const match = file.name.match(LOADER_IN_NAME)
+        if (DEVELOPER_JAR.test(file.name) || (!match && loaderJars)) {
+            return
+        }
+        let loader
         if (match) {
             loader = LOADERS[match[1].toLowerCase()]
-        } else if (!/-(sources|javadoc|api|common|platform)/i.test(file.name) && platformLoaders.length === 1) {
+        } else if (platformLoaders.length === 1) {
             // a release with a single jar for a single loader
             loader = platformLoaders[0]
+        } else {
+            // nothing says what the jar is for
+            return
         }
         // GitHub assets have no Minecraft version: take it from the files of the release for the same loader
         const sameLoader = platformTargets.filter(target => target.loader.split(' / ').includes(loader))
@@ -394,7 +410,7 @@ function classifyFiles(files) {
             .filter(version => version !== UNKNOWN).sort(compareMinecraftVersions).pop() ?? UNKNOWN
         targets[i] = {loader, minecraft}
     })
-    for (const target of targets) {
+    for (const target of targets.filter(Boolean)) {
         // Forge was the only mod loader before Minecraft 1.14, and old files often do not say so
         if (target.loader === UNKNOWN && target.minecraft !== UNKNOWN && compareMinecraftVersions(target.minecraft, '1.14') < 0) {
             target.loader = 'Forge'
@@ -527,7 +543,11 @@ async function classifiedFiles() {
         }
         for (const versionFiles of byVersion.values()) {
             const targets = classifyFiles(versionFiles.map(fileRows => fileRows[fileRows.length - 1]))
-            versionFiles.forEach((fileRows, i) => files.push({...targets[i], rows: fileRows, firstSnapshot}))
+            versionFiles.forEach((fileRows, i) => {
+                if (targets[i]) {
+                    files.push({...targets[i], rows: fileRows, firstSnapshot})
+                }
+            })
         }
     }
     return files
@@ -583,6 +603,10 @@ async function renderMinecraftTimeline(start, end) {
     const byTime = new Map()
     const inRange = new Map()
     for (const {minecraft, rows, firstSnapshot} of await classifiedFiles()) {
+        // files only released on GitHub say no Minecraft version
+        if (minecraft === UNKNOWN) {
+            continue
+        }
         rows.forEach((row, i) => {
             if (row.time <= start || row.time > end) {
                 return
@@ -664,8 +688,14 @@ async function renderTargets(start, end) {
     const loaders = new Map()
     const minecraftVersions = new Map()
     for (const {loader, minecraft, downloads} of values) {
-        loaders.set(loader, (loaders.get(loader) ?? 0) + downloads)
-        minecraftVersions.set(minecraft, (minecraftVersions.get(minecraft) ?? 0) + downloads)
+        // files that say no mod loader only count for the Minecraft version
+        if (loader !== UNKNOWN) {
+            loaders.set(loader, (loaders.get(loader) ?? 0) + downloads)
+        }
+        // files only released on GitHub say no Minecraft version: they only count for the mod loader
+        if (minecraft !== UNKNOWN) {
+            minecraftVersions.set(minecraft, (minecraftVersions.get(minecraft) ?? 0) + downloads)
+        }
     }
     const sorted = map => [...map].filter(([, value]) => value > 0).sort((a, b) => b[1] - a[1])
     let minecraft = sorted(minecraftVersions)
